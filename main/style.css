@@ -1,0 +1,142 @@
+/* style.css */
+
+/* 1. BRAND COLORS */
+:root {
+    --primary-color: #00bfa5; /* Medical Teal */
+    --primary-dark: #00897b;  /* Darker Teal */
+    --secondary-color: #1e293b; /* Dark Navy */
+    --text-dark: #334155;
+    --light-bg: #f8fafc;
+}
+
+/* 2. GLOBAL OVERRIDES */
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* 3. NAVBAR STYLING */
+.navbar {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    background-color: var(--secondary-color) !important;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    font-weight: 600;
+    margin-left: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--primary-color) !important;
+}
+
+/* 4. HERO SECTION */
+.hero-section {
+    position: relative;
+    /* Use a nice placeholder image from Unsplash for a dental vibe */
+    background: linear-gradient(rgba(30, 41, 59, 0.7), rgba(30, 41, 59, 0.7)), 
+                url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 85vh; /* Almost full viewport height */
+    min-height: 500px;
+}
+
+/* 5. BUTTONS */
+.btn {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    padding: 12px 28px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, var(--primary-color), var(--primary-dark));
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(45deg, var(--primary-dark), var(--primary-color));
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 191, 165, 0.4);
+}
+
+.btn-outline-light:hover {
+    color: var(--primary-color);
+    background: white;
+    transform: translateY(-2px);
+}
+
+/* 6. SECTIONS */
+section {
+    padding: 100px 0;
+}
+
+/* 7. SERVICE CARDS */
+.service-card {
+    background: white;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08) !important;
+}
+
+.icon-wrapper {
+    width: 80px;
+    height: 80px;
+    background: rgba(0, 191, 165, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover .icon-wrapper {
+    background: var(--primary-color);
+}
+
+.service-icon {
+    color: var(--primary-color);
+    font-size: 2rem;
+    transition: all 0.3s ease;
+    margin-bottom: 0 !important;
+}
+
+.service-card:hover .service-icon {
+    color: white;
+}
+
+/* 8. FOOTER */
+footer {
+    background-color: var(--secondary-color) !important;
+}
+
+/* 9. UTILS */
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+.placeholder-img {
+    background-color: #e9ecef;
+}
