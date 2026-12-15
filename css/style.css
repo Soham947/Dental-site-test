@@ -1,0 +1,394 @@
+/* ==========================================================================
+   Srinidhi Dental Clinic — Master Stylesheet
+   Modern, elegant, high-performance styling for Srinidhi Dental Clinic
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Design Tokens (CSS Variables)
+   -------------------------------------------------------------------------- */
+:root {
+  --color-peach-50: #FFF9F5;
+  --color-peach-100: #FFF2EA;
+  --color-peach-200: #FEDCCD;
+  --color-peach-300: #FDC4AD;
+  --color-peach-400: #F99F7A;
+  --color-peach-500: #F4794C;
+  --color-peach-600: #E05D2D;
+
+  --color-terracotta: #E0533C;
+  --color-terracotta-hover: #C7422C;
+  --color-terracotta-light: #F8836F;
+  --color-terracotta-accent: #E76F51;
+
+  --color-warmwhite: #FFFDFB;
+  --color-slatewarm-700: #4A3B34;
+  --color-slatewarm-800: #2D221E;
+  --color-slatewarm-900: #1A1310;
+
+  --color-practoblue: #28328C;
+
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, Cambria, 'Times New Roman', Times, serif;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+  --radius-full: 9999px;
+
+  --shadow-glass: 0 10px 30px -5px rgba(224, 83, 60, 0.08);
+  --shadow-glass-hover: 0 20px 35px -10px rgba(224, 83, 60, 0.16);
+  --shadow-glow: 0 0 25px rgba(224, 83, 60, 0.25);
+}
+
+/* --------------------------------------------------------------------------
+   2. Base & Typography Resets
+   -------------------------------------------------------------------------- */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background-color: var(--color-warmwhite);
+  color: var(--color-slatewarm-800);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--color-peach-200);
+  color: var(--color-terracotta);
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+/* --------------------------------------------------------------------------
+   3. Glassmorphism Components
+   -------------------------------------------------------------------------- */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.45) !important;
+  backdrop-filter: blur(20px) saturate(190%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(190%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.65) !important;
+  box-shadow: 0 10px 30px -5px rgba(224, 83, 60, 0.08), inset 0 1px 1px 0 rgba(255, 255, 255, 0.85) !important;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-nav.is-scrolled {
+  background: rgba(255, 255, 255, 0.60) !important;
+  backdrop-filter: blur(24px) saturate(200%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(200%) !important;
+  border-color: rgba(253, 196, 173, 0.55) !important;
+  box-shadow: 0 14px 38px -6px rgba(224, 83, 60, 0.14), inset 0 1px 1px 0 rgba(255, 255, 255, 0.9) !important;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(235, 130, 95, 0.22);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-glass-hover);
+  border-color: rgba(231, 111, 81, 0.45);
+}
+
+/* Premium Glassmorphic Treatment Cards */
+.glass-treatment-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.92) 0%, rgba(254, 238, 230, 0.82) 45%, rgba(253, 204, 185, 0.62) 100%);
+  backdrop-filter: blur(20px) saturate(190%);
+  -webkit-backdrop-filter: blur(20px) saturate(190%);
+  border: 1.5px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 20px 38px -12px rgba(224, 83, 60, 0.14), 0 6px 16px -4px rgba(45, 34, 30, 0.08), inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 1);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-treatment-card:hover {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.96) 0%, rgba(254, 228, 215, 0.9) 45%, rgba(252, 190, 168, 0.72) 100%);
+  transform: translateY(-6px);
+  border-color: rgba(224, 83, 60, 0.45);
+  box-shadow: 0 28px 48px -12px rgba(224, 83, 60, 0.22), 0 10px 24px -6px rgba(45, 34, 30, 0.12), inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 1);
+}
+
+/* Premium Glassmorphic White & Peach Cards */
+.glass-peach-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 249, 245, 0.92) 50%, rgba(254, 222, 208, 0.6) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1.5px solid rgba(253, 196, 173, 0.55);
+  box-shadow: 0 14px 34px -8px rgba(224, 83, 60, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-peach-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(224, 83, 60, 0.45);
+  box-shadow: 0 22px 42px -10px rgba(224, 83, 60, 0.22), 0 0 25px rgba(254, 220, 205, 0.45), inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+.glass-peach-btn {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: all 0.25s ease;
+}
+
+.glass-peach-btn:hover {
+  background: var(--color-peach-100);
+  border-color: var(--color-terracotta);
+  transform: scale(1.05);
+}
+
+/* Glassmorphic Doctor Profile Button */
+.glass-doctor-btn {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.94) 0%, rgba(254, 236, 228, 0.88) 100%);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1.5px solid rgba(224, 83, 60, 0.35);
+  box-shadow: 0 4px 16px -2px rgba(224, 83, 60, 0.12), inset 0 1px 1px 0 rgba(255, 255, 255, 1);
+  color: #1A1310;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-doctor-btn:hover {
+  background: linear-gradient(135deg, #FFFFFF 0%, #FEDCCD 100%);
+  border-color: #E0533C;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px -4px rgba(224, 83, 60, 0.22), 0 0 15px rgba(254, 196, 173, 0.45), inset 0 1px 1px 0 rgba(255, 255, 255, 1);
+  color: #E0533C;
+}
+
+/* Glassmorphic Testimonials Badge & Practo CTA Button */
+.glass-stories-badge {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(253, 196, 173, 0.75);
+  box-shadow: 0 4px 14px -2px rgba(224, 83, 60, 0.08), inset 0 1px 1px 0 rgba(255, 255, 255, 0.95);
+  color: #E0533C;
+}
+
+.glass-practo-feedback-btn {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.94) 0%, rgba(254, 236, 228, 0.85) 100%);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1.5px solid rgba(224, 83, 60, 0.35);
+  box-shadow: 0 6px 20px -3px rgba(224, 83, 60, 0.12), inset 0 1px 1px 0 rgba(255, 255, 255, 1);
+  color: #1A1310;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-practo-feedback-btn:hover {
+  background: linear-gradient(135deg, #FFFFFF 0%, #FEDCCD 100%);
+  border-color: #E0533C;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px -5px rgba(224, 83, 60, 0.22), 0 0 18px rgba(254, 196, 173, 0.45), inset 0 1px 1px 0 rgba(255, 255, 255, 1);
+  color: #E0533C;
+}
+
+/* Revolving Carousel Track & Dots */
+#testimonialsCarousel {
+  position: relative;
+  touch-action: pan-y pinch-zoom;
+}
+
+#testimonialTrack {
+  display: flex;
+  transition: transform 0.6s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+.carousel-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 9999px;
+  background-color: var(--color-peach-300);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.carousel-dot.active {
+  width: 28px;
+  background-color: var(--color-terracotta);
+  box-shadow: 0 2px 8px rgba(224, 83, 60, 0.4);
+}
+
+/* --------------------------------------------------------------------------
+   4. Interactive Before & After Slider
+   -------------------------------------------------------------------------- */
+#sliderContainer {
+  touch-action: none; /* Prevents scroll interception during horizontal dragging on touch */
+  position: relative;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: ew-resize;
+}
+
+#beforeImageWrapper {
+  will-change: width;
+  transition: none;
+}
+
+#sliderHandle {
+  will-change: left;
+  transition: none;
+}
+
+/* --------------------------------------------------------------------------
+   5. Custom Range Input Styling (Teeth Selector)
+   -------------------------------------------------------------------------- */
+input[type=range] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  background: var(--color-peach-200);
+  border-radius: var(--radius-full);
+  height: 8px;
+  outline: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+input[type=range]:focus-visible {
+  outline: 2px solid var(--color-terracotta);
+  outline-offset: 3px;
+}
+
+/* WebKit Thumb */
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 22px;
+  width: 22px;
+  border-radius: 50%;
+  background: var(--color-terracotta);
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(224, 83, 60, 0.4);
+  border: 2px solid #FFFFFF;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type=range]::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+  background: var(--color-terracotta-hover);
+}
+
+/* Mozilla Thumb */
+input[type=range]::-moz-range-thumb {
+  height: 22px;
+  width: 22px;
+  border-radius: 50%;
+  background: var(--color-terracotta);
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(224, 83, 60, 0.4);
+  border: 2px solid #FFFFFF;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type=range]::-moz-range-thumb:hover {
+  transform: scale(1.18);
+  background: var(--color-terracotta-hover);
+}
+
+/* --------------------------------------------------------------------------
+   6. Keyframe Animations (Blobs & Floating Badges)
+   -------------------------------------------------------------------------- */
+@keyframes morph {
+  0% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    transform: rotate(0deg) translate(0, 0);
+  }
+  50% {
+    border-radius: 35% 65% 65% 35% / 50% 60% 40% 50%;
+    transform: rotate(180deg) translate(20px, -20px);
+  }
+  100% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    transform: rotate(360deg) translate(0, 0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.animate-morph {
+  animation: morph 14s ease-in-out infinite alternate;
+  will-change: border-radius, transform;
+}
+
+.animate-float-slow {
+  animation: float 7s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-float-delayed {
+  animation: float 9s ease-in-out 2s infinite;
+  will-change: transform;
+}
+
+/* --------------------------------------------------------------------------
+   7. FAQ Accordion & Utility Transitions
+   -------------------------------------------------------------------------- */
+.faq-content {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Fee button states */
+.fee-btn {
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.fee-btn.active {
+  background-color: var(--color-peach-100) !important;
+  border-color: var(--color-peach-400) !important;
+  color: var(--color-slatewarm-900) !important;
+  box-shadow: 0 4px 12px -2px rgba(224, 83, 60, 0.15);
+}
+
+/* --------------------------------------------------------------------------
+   8. Accessibility & Focus States
+   -------------------------------------------------------------------------- */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-terracotta);
+  outline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   9. Print Stylesheet
+   -------------------------------------------------------------------------- */
+@media print {
+  header,
+  footer,
+  #sliderContainer,
+  #mobileMenuBtn,
+  .animate-morph {
+    display: none !important;
+  }
+  
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  .glass-card {
+    border: 1px solid #CCCCCC !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}

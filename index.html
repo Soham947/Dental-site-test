@@ -1,0 +1,1682 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Srinidhi Dental Clinic | Karve Nagar, Pune — 30+ Years of Aesthetic &amp; Microscopic Dentistry</title>
+  <meta name="description" content="Srinidhi Dental Clinic in Karve Nagar, Pune. Led by Dr. Srinidhi S. R. & Dr. Gauri Srinidhi with 30+ years of excellence in microscopic root canals, painless dental implants, cosmetic smile design, and orthodontics.">
+  <meta name="keywords" content="Dental Clinic Pune, Karve Nagar Dentist, Dr Srinidhi Pune, Root Canal Karve Nagar, Dental Implants Pune, Teeth Cleaning Pune, Orthodontist Karve Nagar">
+  
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Srinidhi Dental Clinic | Karve Nagar, Pune">
+  <meta property="og:description" content="30+ Years of Aesthetic & Microscopic Dental Excellence in Karve Nagar, Pune. Book in-clinic appointments on Practo.">
+  
+  <!-- Google Typography: Plus Jakarta Sans for UI, Playfair Display for editorial elegance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Tailwind Theme Configuration (Externalized) -->
+  <script src="js/tailwind-config.js?v=3.4"></script>
+  
+  <!-- Master Stylesheet (Separated CSS) -->
+  <link rel="stylesheet" href="css/style.css?v=3.4">
+
+  <!-- Direct Embedded Glassmorphism Rules for Instant Styling & No Cache Lag -->
+  <style>
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.45) !important;
+      backdrop-filter: blur(20px) saturate(190%) !important;
+      -webkit-backdrop-filter: blur(20px) saturate(190%) !important;
+      border: 1px solid rgba(255, 255, 255, 0.65) !important;
+      box-shadow: 0 10px 30px -5px rgba(224, 83, 60, 0.08), inset 0 1px 1px 0 rgba(255, 255, 255, 0.85) !important;
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+    .glass-nav.is-scrolled {
+      background: rgba(255, 255, 255, 0.60) !important;
+      backdrop-filter: blur(24px) saturate(200%) !important;
+      -webkit-backdrop-filter: blur(24px) saturate(200%) !important;
+      border-color: rgba(253, 196, 173, 0.55) !important;
+      box-shadow: 0 14px 38px -6px rgba(224, 83, 60, 0.14), inset 0 1px 1px 0 rgba(255, 255, 255, 0.9) !important;
+    }
+
+    /* Glassmorphic Doctor Profile Button */
+    .glass-doctor-btn {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.94) 0%, rgba(254, 236, 228, 0.88) 100%) !important;
+      backdrop-filter: blur(16px) saturate(180%) !important;
+      -webkit-backdrop-filter: blur(16px) saturate(180%) !important;
+      border: 1.5px solid rgba(224, 83, 60, 0.35) !important;
+      box-shadow: 0 4px 16px -2px rgba(224, 83, 60, 0.12), inset 0 1px 1px 0 rgba(255, 255, 255, 1) !important;
+      color: #1A1310 !important;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+    .glass-doctor-btn:hover {
+      background: linear-gradient(135deg, #FFFFFF 0%, #FEDCCD 100%) !important;
+      border-color: #E0533C !important;
+      transform: translateY(-2px) !important;
+      box-shadow: 0 8px 24px -4px rgba(224, 83, 60, 0.22), 0 0 15px rgba(254, 196, 173, 0.45), inset 0 1px 1px 0 rgba(255, 255, 255, 1) !important;
+      color: #E0533C !important;
+    }
+
+    /* Premium Glassmorphic Treatment Cards */
+    .glass-treatment-card {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.92) 0%, rgba(254, 238, 230, 0.82) 45%, rgba(253, 204, 185, 0.62) 100%) !important;
+      backdrop-filter: blur(20px) saturate(190%) !important;
+      -webkit-backdrop-filter: blur(20px) saturate(190%) !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.95) !important;
+      box-shadow: 0 20px 38px -12px rgba(224, 83, 60, 0.14), 0 6px 16px -4px rgba(45, 34, 30, 0.08), inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 1) !important;
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+    .glass-treatment-card:hover {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.96) 0%, rgba(254, 228, 215, 0.9) 45%, rgba(252, 190, 168, 0.72) 100%) !important;
+      transform: translateY(-6px) !important;
+      border-color: rgba(224, 83, 60, 0.45) !important;
+      box-shadow: 0 28px 48px -12px rgba(224, 83, 60, 0.22), 0 10px 24px -6px rgba(45, 34, 30, 0.12), inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 1) !important;
+    }
+
+    /* Glassmorphic Testimonials Badge & Practo CTA Button */
+    .glass-stories-badge {
+      background: rgba(255, 255, 255, 0.75) !important;
+      backdrop-filter: blur(16px) saturate(180%) !important;
+      -webkit-backdrop-filter: blur(16px) saturate(180%) !important;
+      border: 1px solid rgba(253, 196, 173, 0.75) !important;
+      box-shadow: 0 4px 14px -2px rgba(224, 83, 60, 0.08), inset 0 1px 1px 0 rgba(255, 255, 255, 0.95) !important;
+      color: #E0533C !important;
+    }
+
+    .glass-practo-feedback-btn {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.94) 0%, rgba(254, 236, 228, 0.85) 100%) !important;
+      backdrop-filter: blur(16px) saturate(180%) !important;
+      -webkit-backdrop-filter: blur(16px) saturate(180%) !important;
+      border: 1.5px solid rgba(224, 83, 60, 0.35) !important;
+      box-shadow: 0 6px 20px -3px rgba(224, 83, 60, 0.12), inset 0 1px 1px 0 rgba(255, 255, 255, 1) !important;
+      color: #1A1310 !important;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    }
+    .glass-practo-feedback-btn:hover {
+      background: linear-gradient(135deg, #FFFFFF 0%, #FEDCCD 100%) !important;
+      border-color: #E0533C !important;
+      transform: translateY(-2px) !important;
+      box-shadow: 0 10px 28px -5px rgba(224, 83, 60, 0.22), 0 0 18px rgba(254, 196, 173, 0.45), inset 0 1px 1px 0 rgba(255, 255, 255, 1) !important;
+      color: #E0533C !important;
+    }
+
+    /* Floating Responsive Glassmorphic Treatment Selector */
+    .glass-treatment-selector {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.88) 0%, rgba(254, 238, 230, 0.70) 100%) !important;
+      backdrop-filter: blur(18px) saturate(180%) !important;
+      -webkit-backdrop-filter: blur(18px) saturate(180%) !important;
+      border: 1.5px solid rgba(255, 255, 255, 0.95) !important;
+      box-shadow: 0 10px 24px -5px rgba(224, 83, 60, 0.10), 0 4px 10px -2px rgba(45, 34, 30, 0.05), inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 1) !important;
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+      cursor: pointer;
+    }
+    .glass-treatment-selector:hover {
+      transform: translateY(-4px) !important;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(254, 230, 218, 0.88) 100%) !important;
+      border-color: rgba(224, 83, 60, 0.40) !important;
+      box-shadow: 0 18px 32px -6px rgba(224, 83, 60, 0.20), 0 6px 14px -3px rgba(45, 34, 30, 0.08), inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 1) !important;
+    }
+    .glass-treatment-selector.active {
+      transform: translateY(-3px) !important;
+      background: linear-gradient(135deg, #FFFFFF 0%, #FEDCCD 100%) !important;
+      border-color: rgba(224, 83, 60, 0.65) !important;
+      box-shadow: 0 16px 30px -4px rgba(224, 83, 60, 0.24), 0 0 18px rgba(254, 196, 173, 0.45), inset 0 1.5px 1.5px 0 rgba(255, 255, 255, 1) !important;
+    }
+  </style>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Master Application Script (Separated JS) -->
+  <script src="js/main.js?v=3.4" defer></script>
+</head>
+<body class="relative antialiased selection:bg-peach-200 selection:text-terracotta">
+
+  <!-- Ambient Morphing Organic Blobs -->
+  <div class="fixed inset-0 pointer-events-none -z-10 overflow-hidden" aria-hidden="true">
+    <div class="absolute -top-[12%] -left-[10%] w-[55vw] h-[55vw] max-w-[650px] max-h-[650px] bg-peach-200/55 rounded-full blur-[110px] animate-morph"></div>
+    <div class="absolute top-[35%] -right-[10%] w-[50vw] h-[50vw] max-w-[580px] max-h-[580px] bg-peach-300/40 rounded-full blur-[120px] animate-morph" style="animation-delay: -5s;"></div>
+    <div class="absolute -bottom-[10%] left-[20%] w-[45vw] h-[45vw] max-w-[520px] max-h-[520px] bg-peach-100/80 rounded-full blur-[100px] animate-morph" style="animation-delay: -8s;"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="fixed top-0 inset-x-0 z-40 transition-all duration-300 py-2 sm:py-2.5 px-3 sm:px-5 lg:px-8" id="mainHeader">
+    <div id="headerNavbar" class="w-full max-w-[1300px] mx-auto flex items-center justify-between glass-nav rounded-xl sm:rounded-2xl px-3.5 sm:px-5 lg:px-6 py-2 sm:py-2.5 transition-all duration-300">
+      
+      <!-- Clinic Brand -->
+      <a href="#" class="flex items-center gap-2.5 sm:gap-3 group flex-shrink-0" aria-label="Srinidhi Dental Clinic Home">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-peach-500 to-terracotta flex items-center justify-center text-white shadow-md shadow-terracotta/25 group-hover:scale-105 transition-transform flex-shrink-0">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 sm:w-5 sm:h-5 text-white flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.6C14 1.5 17.5 1.5 19.5 3.2C21.5 4.8 22.5 7.8 22 11C21.5 14 19.8 17.5 18.5 20.8C18 22 17.2 23 15.8 23C14.6 23 14 21.8 13.8 19.8C13.5 16.5 13 13.8 12 13.8C11 13.8 10.5 16.5 10.2 19.8C10 21.8 9.4 23 8.2 23C6.8 23 6 22 5.5 20.8C4.2 17.5 2.5 14 2 11C1.5 7.8 2.5 4.8 4.5 3.2C6.5 1.5 10 1.5 12 2.6Z"/>
+          </svg>
+        </div>
+        <div class="flex-shrink-0">
+          <span class="text-xs sm:text-[13px] md:text-sm xl:text-base font-editorial font-bold text-slatewarm-900 tracking-tight uppercase block leading-tight whitespace-nowrap">SRINIDHI DENTAL CLINIC</span>
+          <span class="text-[10px] sm:text-[11px] tracking-wider uppercase font-bold text-terracotta block mt-0.5 whitespace-nowrap">Karve Nagar, Pune</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-2 xl:gap-5 2xl:gap-6 text-[11px] xl:text-xs tracking-wide uppercase font-semibold text-slatewarm-700 flex-shrink-0 mx-2 xl:mx-3" aria-label="Primary Navigation">
+        <a href="#about" class="hover:text-terracotta transition-colors whitespace-nowrap">Doctors</a>
+        <a href="#specialities" class="hover:text-terracotta transition-colors whitespace-nowrap">Specialities</a>
+        <a href="#transformation" class="hover:text-terracotta transition-colors whitespace-nowrap">Smile Transformations</a>
+        <a href="#testimonials" class="hover:text-terracotta transition-colors whitespace-nowrap">Patient Stories</a>
+        <a href="#fees" class="hover:text-terracotta transition-colors whitespace-nowrap">Treatment Guide</a>
+        <a href="#clinic-info" class="hover:text-terracotta transition-colors whitespace-nowrap">Clinic Details</a>
+      </nav>
+
+      <!-- Primary Action: Call Now Button -->
+      <div class="flex items-center gap-2 sm:gap-2.5 flex-shrink-0">
+        <a 
+          href="tel:+919822000000" 
+          class="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-bold bg-terracotta hover:bg-terracotta-hover text-white px-3.5 sm:px-4 xl:px-5 py-2 rounded-full shadow-md shadow-terracotta/30 hover:shadow-lg hover:shadow-terracotta/40 transition-all active:scale-95 group flex-shrink-0 whitespace-nowrap"
+          aria-label="Call Srinidhi Dental Clinic"
+        >
+          <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+          <span>Call Now</span>
+        </a>
+
+        <!-- Mobile Menu Trigger -->
+        <button 
+          id="mobileMenuBtn" 
+          class="lg:hidden p-1.5 rounded-lg text-slatewarm-900 hover:bg-peach-100 transition-colors" 
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Navigation -->
+    <div id="mobileMenu" class="lg:hidden hidden mt-2 glass-nav rounded-2xl p-5 shadow-xl border border-peach-200 transition-all">
+      <div class="flex flex-col gap-3.5 text-sm font-semibold text-slatewarm-800">
+        <a href="#about" class="py-1 hover:text-terracotta">Doctors</a>
+        <a href="#specialities" class="py-1 hover:text-terracotta">Treatments &amp; Surgeries</a>
+        <a href="#transformation" class="py-1 hover:text-terracotta">Smile Transformation</a>
+        <a href="#testimonials" class="py-1 hover:text-terracotta">Patient Stories (257+)</a>
+        <a href="#fees" class="py-1 hover:text-terracotta">Treatment Guide</a>
+        <a href="#clinic-info" class="py-1 hover:text-terracotta">Timings &amp; Location</a>
+        <div class="pt-3 border-t border-peach-200">
+          <a 
+            href="tel:+919822000000" 
+            class="w-full flex items-center justify-center gap-2 text-xs uppercase tracking-wider font-bold bg-terracotta text-white py-3 rounded-xl shadow-md"
+          >
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            <span>Call Now</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          
+          <!-- Hero Copywriting -->
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            <h1 class="font-editorial text-4xl sm:text-6xl lg:text-[4rem] font-bold leading-[1.1] text-slatewarm-900">
+            Gentle and personalized dental care based on digital precision and backed by over <span class="italic text-terracotta font-semibold underline decoration-peach-300 decoration-wavy underline-offset-8">five decades</span> of combined experience.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slatewarm-700 max-w-xl mx-auto lg:mx-0 font-light leading-relaxed">
+              Co-Founded by two dedicated dental specialists, Dr. Srinidhi S R, Restorative dentist and senior Endodontist, who specializes in single-vist root canal treatment and Dr. Gauri Srinidhi, Periodontist and Implantologist with special interest in full mouth rehabilitation.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+              <a 
+                href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-terracotta/30 hover:shadow-xl hover:shadow-terracotta/40 transition-all flex items-center justify-center gap-2.5 group"
+              >
+                <span>Book In-Clinic Visit on Practo</span>
+                <i data-lucide="external-link" class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </a>
+
+              <a href="tel:+919822000000" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-white/80 hover:bg-white text-slatewarm-800 border border-peach-200 text-xs uppercase tracking-wider font-bold shadow-sm hover:shadow transition-all flex items-center justify-center gap-2 group">
+                <i data-lucide="phone" class="w-4 h-4 text-terracotta group-hover:scale-110 transition-transform"></i>
+                <span>Call Now</span>
+              </a>
+            </div>
+
+            <!-- Practo Verified Metrics -->
+            <div class="grid grid-cols-3 gap-2 sm:gap-4 pt-6 max-w-lg mx-auto lg:mx-0 border-t border-peach-200">
+              <div class="text-center lg:text-left">
+                <div class="h-9 sm:h-10 flex items-center justify-center lg:justify-start gap-1">
+                  <span class="text-2xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">5.0</span>
+                  <i data-lucide="star" class="w-4 h-4 fill-amber-500 text-amber-500 shrink-0 translate-y-[2px]"></i>
+                </div>
+                <p class="text-[11px] text-slatewarm-700 font-semibold mt-1 leading-snug">257+ Practo Stories</p>
+              </div>
+              <div class="text-center lg:text-left">
+                <div class="h-9 sm:h-10 flex items-center justify-center lg:justify-start">
+                  <span class="text-2xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">30</span>
+                  <span class="text-2xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">+</span>
+                </div>
+                <p class="text-[11px] text-slatewarm-700 font-semibold mt-1 leading-snug">Years Clinical Experience</p>
+              </div>
+              <div class="text-center lg:text-left">
+                <div class="h-9 sm:h-10 flex items-center justify-center lg:justify-start">
+                  <span class="text-2xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">98</span>
+                  <span class="text-2xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">%</span>
+                </div>
+                <p class="text-[11px] text-slatewarm-700 font-semibold mt-1 leading-snug">Patient Recommendation</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual Representation -->
+          <div class="lg:col-span-5 relative flex justify-center">
+            <div class="relative w-full max-w-md aspect-[4/5] rounded-[2.5rem] p-3.5 glass-card shadow-2xl">
+              <div class="w-full h-full rounded-[2rem] overflow-hidden relative group">
+                <img 
+                  src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80" 
+                  alt="Modern Dental Operatory" 
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  onerror="this.src='https://placehold.co/800x1000/FEDCCD/2D221E?text=Srinidhi+Dental+Operatory'"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-slatewarm-900/60 via-transparent to-transparent"></div>
+                
+                <div class="absolute bottom-5 left-5 right-5 text-white">
+                  <span class="text-[10px] tracking-widest uppercase font-bold text-peach-300">Modern Operatory</span>
+                  <p class="text-sm font-semibold">3 State-of-the-Art Dental Chairs &amp; Digital Radiography</p>
+                </div>
+              </div>
+
+              <!-- Floating Practo Badge Card -->
+              <div class="absolute -left-6 top-10 glass-card rounded-2xl p-3.5 shadow-xl flex items-center gap-3 animate-float-slow max-w-[220px]">
+                <div class="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-practoblue font-bold text-sm shrink-0">
+                  <i data-lucide="award" class="w-5 h-5 text-practoblue"></i>
+                </div>
+                <div>
+                  <h4 class="text-xs font-bold text-slatewarm-900">Practo Verified</h4>
+                  <p class="text-[10px] text-slatewarm-700">Top Rated in Karve Nagar</p>
+                </div>
+              </div>
+
+              <!-- Floating Sterilization Protocol Badge -->
+              <div class="absolute -right-6 bottom-14 glass-card rounded-2xl p-3.5 shadow-xl flex items-center gap-3 animate-float-delayed max-w-[210px]">
+                <div class="w-10 h-10 rounded-xl bg-peach-100 flex items-center justify-center text-terracotta shrink-0">
+                  <i data-lucide="shield-check" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="text-xs font-bold text-slatewarm-900">Strict Asepsis</h4>
+                  <p class="text-[10px] text-slatewarm-700">Hospital-grade Autoclave</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Highlights Strip -->
+    <section class="py-10 bg-white/75 border-y border-peach-200 backdrop-blur-md">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 md:justify-items-center">
+          
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-peach-100 flex items-center justify-center text-terracotta shrink-0">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-xs uppercase tracking-wider text-slatewarm-900">Opp. Vandevi Mandir</h3>
+              <p class="text-[11px] text-slatewarm-700 mt-0.5">Vithai Plaza, Karve Nagar, Pune</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-peach-100 flex items-center justify-center text-terracotta shrink-0">
+              <i data-lucide="clock" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-xs uppercase tracking-wider text-slatewarm-900">Mon – Sat Timings</h3>
+              <p class="text-[11px] text-slatewarm-700 mt-0.5">10:00 AM – 6:30 PM</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-peach-100 flex items-center justify-center text-terracotta shrink-0">
+              <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-xs uppercase tracking-wider text-slatewarm-900">Three Dental Chairs</h3>
+              <p class="text-[11px] text-slatewarm-700 mt-0.5">Pre-planned minimal wait times</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet the Doctors Section -->
+    <section id="about" class="py-24 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+          <div>
+            <span class="text-xs uppercase tracking-widest text-terracotta font-bold">Leading Specialists</span>
+            <h2 class="font-editorial text-3xl sm:text-5xl text-slatewarm-900 mt-2 font-bold">
+              Meet the Doctors at Our Clinic
+            </h2>
+          </div>
+          <p class="text-sm text-slatewarm-700 max-w-md font-light">
+            With credentials from premier government institutes and university gold medals, our clinicians prioritize biological preservation and gentle execution.
+          </p>
+        </div>
+
+        <!-- 2 Main Doctors Cards Grid + Consultants Panel -->
+        <div class="max-w-5xl mx-auto">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          
+          <!-- Doctor 1: Dr. Srinidhi S. R. -->
+          <div class="glass-card rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="aspect-[4/5] rounded-2xl overflow-hidden mb-6 relative bg-peach-100">
+                <img 
+                  src="https://placehold.co/600x750/FDC4AD/2D221E?text=Dr.+Srinidhi+S.+R." 
+                  alt="Dr. Srinidhi S. R." 
+                  class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500"
+                />
+                <div class="absolute top-3 right-3 bg-white/95 backdrop-blur-md px-2.5 py-1 rounded-full text-[11px] font-bold text-slatewarm-900 shadow">
+                  30 Years Experience
+                </div>
+              </div>
+
+              <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta">Endodontist &amp; Cosmetic Dentist</span>
+              <h3 class="font-editorial text-2xl font-bold text-slatewarm-900 mt-1">Dr. Srinidhi S. R.</h3>
+              <p class="text-xs text-slatewarm-700 font-semibold mt-0.5">BDS, MDS - Conservative Dentistry &amp; Endodontics</p>
+              
+              <div class="mt-4 pt-4 border-t border-peach-200 text-xs text-slatewarm-700 space-y-2 leading-relaxed">
+                <p>• Specializes in painless, single visit Root Canal Treatments (RCT) and management of unsuccessful old RCTs ceramic inlays and onlays.</p>
+                <p>• Special interest in saving teeth by minimally invasive procedures like fragment reattachment, internal bleaching, and teeth whitening.</p>
+                <p>• Professor and post-graduate teacher with 24+ years experience.</p>
+              </div>
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-peach-200">
+              <a 
+                href="https://www.practo.com/pune/doctor/dr-srinidhi-s-r-1-dentist?specialization=Endodontist&practice_id=666522&sem=true" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="glass-doctor-btn w-full py-2.5 rounded-xl text-slatewarm-900 text-xs font-bold flex items-center justify-center gap-2 group transition-all"
+              >
+                <span>View Practo Profile</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-terracotta group-hover:scale-110 transition-transform"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Doctor 2: Dr. Gauri Srinidhi -->
+          <div class="glass-card rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="aspect-[4/5] rounded-2xl overflow-hidden mb-6 relative bg-peach-100">
+                <img 
+                  src="https://placehold.co/600x750/FDC4AD/2D221E?text=Dr.+Gauri+Srinidhi" 
+                  alt="Dr. Gauri Srinidhi" 
+                  class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500"
+                />
+                <div class="absolute top-3 right-3 bg-white/95 backdrop-blur-md px-2.5 py-1 rounded-full text-[11px] font-bold text-slatewarm-900 shadow">
+                  29 Years Experience
+                </div>
+              </div>
+
+              <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta">Periodontist &amp; Implantologist</span>
+              <h3 class="font-editorial text-2xl font-bold text-slatewarm-900 mt-1">Dr. Gauri Srinidhi</h3>
+              <p class="text-xs text-slatewarm-700 font-semibold mt-0.5">BDS, MDS - Periodontics</p>
+              
+              <div class="mt-4 pt-4 border-t border-peach-200 text-xs text-slatewarm-700 space-y-2 leading-relaxed">
+                <p>• Gold Medallist in Anatomy, Periodontics &amp; Conservative Dentistry at graduate level.</p>
+                <p>• Masters Topper at Mumbai University.</p>
+                <p>• Known for thorough explanations &amp; transparent treatment options in complex cases like Full Mouth Rehab and Dental Implants.</p>
+              </div>
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-peach-200">
+              <a 
+                href="https://www.practo.com/pune/doctor/dr-gauri-srinidhi-dentist-1?specialization=Dentist&practice_id=666522&sem=true" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="glass-doctor-btn w-full py-2.5 rounded-xl text-slatewarm-900 text-xs font-bold flex items-center justify-center gap-2 group transition-all"
+              >
+                <span>View Practo Profile</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-terracotta group-hover:scale-110 transition-transform"></i>
+              </a>
+            </div>
+          </div>
+
+          </div>
+
+          <!-- Visiting Consultants Rectangle (3 Consultants without Photos) -->
+          <div class="glass-card rounded-3xl p-6 sm:p-8 mt-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 mb-6 border-b border-peach-200/80">
+              <div>
+                <span class="text-[11px] uppercase tracking-widest text-terracotta font-bold">Visiting Specialists</span>
+                <h3 class="font-editorial text-2xl font-bold text-slatewarm-900 mt-0.5">Consultant Panel</h3>
+              </div>
+              <span class="text-xs text-slatewarm-700 font-medium">Available by prior appointment</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+              
+              <!-- Consultant 1: Dr. Ashish Chinchanikar -->
+              <div class="bg-white/75 rounded-2xl p-5 border border-peach-200/90 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-1.5">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-terracotta">Consultant Orthodontist</span>
+                    <span class="text-[10px] font-bold text-slatewarm-700 bg-peach-100/90 px-2 py-0.5 rounded-full shrink-0">19 Yrs Exp.</span>
+                  </div>
+                  <h4 class="font-editorial text-lg font-bold text-slatewarm-900">Dr. Ashish Chinchanikar</h4>
+                  <p class="text-[11px] text-slatewarm-700 font-semibold mt-0.5">BDS, MDS - Orthodontics &amp; Dentofacial Orthopedics</p>
+                  <p class="text-xs text-slatewarm-700 mt-3 leading-relaxed">
+                    Specialist in adolescent &amp; adult teeth realignment, braces, clear aligners, bite correction, and facial profile balancing.
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-peach-200/70">
+                  <a 
+                    href="https://www.practo.com/pune/doctor/dr-ashish-chinchanikar?specialization=Orthodontist&practice_id=666522&sem=true" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    class="glass-doctor-btn w-full py-2 rounded-xl text-slatewarm-900 text-xs font-bold flex items-center justify-center gap-1.5 group transition-all"
+                  >
+                    <span>View Practo Profile</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5 text-terracotta group-hover:scale-110 transition-transform"></i>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Consultant 2: Placeholder -->
+              <div class="bg-white/45 rounded-2xl p-5 border border-dashed border-peach-300/80 flex flex-col justify-between">
+                <div>
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-terracotta">Visiting Consultant</span>
+                  <h4 class="font-editorial text-lg font-bold text-slatewarm-900 mt-1.5">Consultant Specialist</h4>
+                  <p class="text-[11px] text-slatewarm-600 font-semibold mt-0.5">Specialization Details Pending</p>
+                  <p class="text-xs text-slatewarm-600 mt-3 leading-relaxed">
+                    Visiting specialist credentials, qualifications, and clinical focus will be updated here shortly.
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-peach-200/50">
+                  <span class="text-[11px] font-semibold text-slatewarm-500">Details coming soon</span>
+                </div>
+              </div>
+
+              <!-- Consultant 3: Placeholder -->
+              <div class="bg-white/45 rounded-2xl p-5 border border-dashed border-peach-300/80 flex flex-col justify-between">
+                <div>
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-terracotta">Visiting Consultant</span>
+                  <h4 class="font-editorial text-lg font-bold text-slatewarm-900 mt-1.5">Consultant Specialist</h4>
+                  <p class="text-[11px] text-slatewarm-600 font-semibold mt-0.5">Specialization Details Pending</p>
+                  <p class="text-xs text-slatewarm-600 mt-3 leading-relaxed">
+                    Visiting specialist credentials, qualifications, and clinical focus will be updated here shortly.
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-peach-200/50">
+                  <span class="text-[11px] font-semibold text-slatewarm-500">Details coming soon</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Specialities & Treatments Section -->
+    <section id="specialities" class="py-24 bg-white/70 border-y border-peach-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span class="text-xs uppercase tracking-widest text-terracotta font-bold">57+ Surgeries &amp; Treatments</span>
+          <h2 class="font-editorial text-3xl sm:text-5xl text-slatewarm-900 mt-2 font-bold">
+            Comprehensive Dental Specialities
+          </h2>
+          <p class="text-sm text-slatewarm-700 mt-3 font-light">
+            From single-visit root canal treatments to advanced periodontal therapy and dental implants fixing in Karve Nagar.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Treatment 1: RCT -->
+          <div class="glass-treatment-card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-white/85 border border-peach-200/80 shadow-sm flex items-center justify-center text-terracotta mb-5 backdrop-blur-md">
+                <i data-lucide="shield-plus" class="w-6 h-6"></i>
+              </div>
+              <span class="text-[10px] font-bold tracking-widest uppercase text-terracotta">Magnification Enabled</span>
+              <h3 class="font-editorial text-2xl font-bold text-slatewarm-900 mt-1 mb-2">Root Canal Treatment (RCT)</h3>
+              <p class="text-xs text-slatewarm-700 leading-relaxed">
+                Painless root canals conducted by Endodontist Dr. Srinidhi S. R. with rotary instruments, digital apex locators, and single-sitting options.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-peach-200/80 flex items-center justify-start">
+              <a href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-terracotta inline-flex items-center gap-1 hover:underline">
+                Practo Info <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Treatment 2: Dental Implants -->
+          <div class="glass-treatment-card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-white/85 border border-peach-200/80 shadow-sm flex items-center justify-center text-terracotta mb-5 backdrop-blur-md">
+                <i data-lucide="anchor" class="w-6 h-6"></i>
+              </div>
+              <span class="text-[10px] font-bold tracking-widest uppercase text-terracotta">Implantology</span>
+              <h3 class="font-editorial text-2xl font-bold text-slatewarm-900 mt-1 mb-2">Dental Implants</h3>
+              <p class="text-xs text-slatewarm-700 leading-relaxed">
+                Best artificial replacement of missing single or multiple teeth done after prescise evaluation of jaw bone to regain the function of natural teeth and get back the smile and confidence.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-peach-200/80 flex items-center justify-start">
+              <a href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-terracotta inline-flex items-center gap-1 hover:underline">
+                Practo Info <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Treatment 3: Veneers & Crowns -->
+          <div class="glass-treatment-card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-white/85 border border-peach-200/80 shadow-sm flex items-center justify-center text-terracotta mb-5 backdrop-blur-md">
+                <i data-lucide="sparkles" class="w-6 h-6"></i>
+              </div>
+              <span class="text-[10px] font-bold tracking-widest uppercase text-terracotta">Aesthetic Restoration</span>
+              <h3 class="font-editorial text-2xl font-bold text-slatewarm-900 mt-1 mb-2">Smile Design &amp; Ceramic Veneers</h3>
+              <p class="text-xs text-slatewarm-700 leading-relaxed">
+               Metal-free all ceramic zirconia and E-max porcelain crowns &amp; veneers made using CAD CAM technology, crafted to rectify discolored, chipped, or irregularly spaced teeth to appear natural.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-peach-200/80 flex items-center justify-start">
+              <a href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-terracotta inline-flex items-center gap-1 hover:underline">
+                Practo Info <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Treatment 4: Orthodontics & Braces -->
+          <div class="glass-treatment-card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-white/85 border border-peach-200/80 shadow-sm flex items-center justify-center text-terracotta mb-5 backdrop-blur-md">
+                <i data-lucide="smile" class="w-6 h-6"></i>
+              </div>
+              <span class="text-[10px] font-bold tracking-widest uppercase text-terracotta">Orthodontics</span>
+              <h3 class="font-editorial text-2xl font-bold text-slatewarm-900 mt-1 mb-2">Teeth Straightening &amp; Aligners</h3>
+              <p class="text-xs text-slatewarm-700 leading-relaxed">
+                Conventional braces as well as clear invisible alligners for young children, teenagers and adults to correct the mallallignment that causes asthetic problems or hygiene issues. Done under the care of Dr. Ashish Chinchanikar.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-peach-200/80 flex items-center justify-start">
+              <a href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-terracotta inline-flex items-center gap-1 hover:underline">
+                Practo Info <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Treatment 5: Periodontics & Gum Care -->
+          <div class="glass-treatment-card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-white/85 border border-peach-200/80 shadow-sm flex items-center justify-center text-terracotta mb-5 backdrop-blur-md">
+                <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+              </div>
+              <span class="text-[10px] font-bold tracking-widest uppercase text-terracotta">Periodontics</span>
+              <h3 class="font-editorial text-2xl font-bold text-slatewarm-900 mt-1 mb-2">Periodontal Care &amp; Gum Surgeries</h3>
+              <p class="text-xs text-slatewarm-700 leading-relaxed">
+                Treatment for bleeding gums, weak gums, bad breath, and loose teeth using deep ultrasonic scaling or flap surgeries or grafting, Gum surgeries like crown lengthening procedures or gum de-pigmentation as a supportive treatment for asthetic and restorative procedures. Done under the care of Dr. Gauri Srinidhi.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-peach-200/80 flex items-center justify-start">
+              <a href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-terracotta inline-flex items-center gap-1 hover:underline">
+                Practo Info <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Treatment 6: Wisdom Teeth Removal -->
+          <div class="glass-treatment-card rounded-3xl p-7 flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-white/85 border border-peach-200/80 shadow-sm flex items-center justify-center text-terracotta mb-5 backdrop-blur-md">
+                <i data-lucide="scissors" class="w-6 h-6"></i>
+              </div>
+              <span class="text-[10px] font-bold tracking-widest uppercase text-terracotta">Oral Surgery</span>
+              <h3 class="font-editorial text-2xl font-bold text-slatewarm-900 mt-1 mb-2">Wisdom Tooth Removal or Disimpaction</h3>
+              <p class="text-xs text-slatewarm-700 leading-relaxed">
+                Gentle surgical extraction of impacted third molars with advanced local anesthesia protocols, minimizing post-op swelling and discomfort. Done under the care of Dr. Priyadarshini Gir.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-peach-200/80 flex items-center justify-start">
+              <a href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-terracotta inline-flex items-center gap-1 hover:underline">
+                Practo Info <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Interactive Smile Transformation Section -->
+    <section id="transformation" class="py-24 relative">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs uppercase tracking-widest text-terracotta font-bold">Clinical Results</span>
+          <h2 class="font-editorial text-3xl sm:text-5xl text-slatewarm-900 mt-2 font-bold">
+            Interactive Smile Transformation
+          </h2>
+          <p class="text-xs sm:text-sm text-slatewarm-700 mt-3 font-light">
+            Slide horizontally to inspect the difference achieved with ceramic restoration &amp; alignment at Srinidhi Dental Clinic.
+          </p>
+        </div>
+
+        <!-- Slider Container -->
+        <div 
+          class="relative w-full aspect-[16/9] max-h-[500px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white select-none" 
+          id="sliderContainer"
+        >
+          <!-- AFTER Image -->
+          <img 
+            src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1400&q=80" 
+            alt="After Smile Transformation" 
+            class="absolute inset-0 w-full h-full object-cover"
+            onerror="this.src='https://placehold.co/1200x800/FFF2EA/2D221E?text=After+Restoration'"
+          />
+          <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs font-bold text-slatewarm-900 shadow">
+            AFTER (Ceramic Restorations &amp; Alignment)
+          </div>
+
+          <!-- BEFORE Image (clipped) -->
+          <div id="beforeImageWrapper" class="absolute inset-y-0 left-0 overflow-hidden w-1/2">
+            <img 
+              src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=1400&q=80" 
+              alt="Before Treatment" 
+              class="absolute inset-y-0 left-0 max-w-none w-full h-full object-cover"
+              style="filter: grayscale(25%) contrast(90%);"
+              onerror="this.src='https://placehold.co/1200x800/FEDCCD/2D221E?text=Before+Treatment'"
+            />
+            <div class="absolute top-4 left-4 bg-slatewarm-900/85 backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs font-bold text-white shadow">
+              BEFORE
+            </div>
+          </div>
+
+          <!-- Divider Handle -->
+          <div id="sliderHandle" class="absolute inset-y-0 left-1/2 -ml-0.5 w-1 bg-white cursor-ew-resize flex items-center justify-center shadow-lg">
+            <div class="w-10 h-10 -ml-[19px] rounded-full bg-white shadow-xl flex items-center justify-center border-2 border-terracotta text-terracotta hover:scale-110 active:scale-95 transition-transform">
+              <i data-lucide="chevrons-left-right" class="w-5 h-5"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-between text-xs text-slatewarm-700 mt-4 px-2">
+          <span>Procedure: Anterior Aesthetic Veneers &amp; Gum Contouring</span>
+          <span class="mt-1 sm:mt-0 font-bold text-terracotta">Srinidhi Dental Clinic • Karve Nagar, Pune</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Verified Practo Stories Section -->
+    <section id="testimonials" class="py-24 bg-white/70 border-y border-peach-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+          <div class="max-w-2xl">
+            <div class="glass-stories-badge inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold text-terracotta mb-3">
+              <i data-lucide="shield-check" class="w-3.5 h-3.5 text-terracotta"></i>
+              <span>Verified Patient Stories from Practo Profile</span>
+            </div>
+            <h2 class="font-editorial text-3xl sm:text-5xl text-slatewarm-900 font-bold">
+              Real Stories, Genuine Care
+            </h2>
+            <p class="text-sm text-slatewarm-700 mt-2 font-light">
+              Read authentic feedback shared on Practo by our patients treated in Karve Nagar over the last decade.
+            </p>
+          </div>
+
+          <!-- Carousel Controls -->
+          <div class="flex items-center gap-3 shrink-0">
+            <button 
+              type="button"
+              id="prevTestimonialBtn" 
+              class="w-11 h-11 rounded-full glass-peach-btn flex items-center justify-center text-slatewarm-800 hover:text-terracotta border border-peach-300 shadow-sm hover:shadow-md transition-all active:scale-95"
+              aria-label="Previous testimonial"
+            >
+              <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+            <button 
+              type="button"
+              id="nextTestimonialBtn" 
+              class="w-11 h-11 rounded-full glass-peach-btn flex items-center justify-center text-slatewarm-800 hover:text-terracotta border border-peach-300 shadow-sm hover:shadow-md transition-all active:scale-95"
+              aria-label="Next testimonial"
+            >
+              <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- 1x3 Revolving Carousel Viewport -->
+        <div class="relative overflow-hidden py-4 -my-4" id="testimonialsCarousel">
+          <div 
+            id="testimonialTrack" 
+            class="flex transition-transform duration-500 ease-out will-change-transform"
+          >
+            <!-- Card 1: Madhavi Bhagwat -->
+            <div class="w-full md:w-1/2 lg:w-1/3 shrink-0 px-3">
+              <div class="glass-peach-card rounded-3xl p-7 flex flex-col justify-between h-full min-h-[300px] relative overflow-hidden group">
+                <div>
+                  <div class="flex items-center justify-between mb-5">
+                    <div class="flex text-amber-500 gap-1">
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <div class="w-8 h-8 rounded-full bg-peach-100 flex items-center justify-center text-terracotta">
+                      <i data-lucide="quote" class="w-4 h-4"></i>
+                    </div>
+                  </div>
+                  <p class="text-xs sm:text-[13px] text-slatewarm-800 leading-relaxed italic mb-6">
+                    "She told me very smoothly and asked me whether I understood what she said about the treatment. She gave us 2 options and told which is better for the long term and beneficial to me. I also like the messaging system for appointment remembrance!"
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-peach-200/80 flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-full bg-peach-200 text-terracotta font-bold text-xs flex items-center justify-center shrink-0">
+                    M
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-slatewarm-900">Madhavi Bhagwat</h4>
+                    <p class="text-[11px] text-terracotta font-semibold">Visited Dr. Gauri Srinidhi</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2: Sujit Padhye -->
+            <div class="w-full md:w-1/2 lg:w-1/3 shrink-0 px-3">
+              <div class="glass-peach-card rounded-3xl p-7 flex flex-col justify-between h-full min-h-[300px] relative overflow-hidden group">
+                <div>
+                  <div class="flex items-center justify-between mb-5">
+                    <div class="flex text-amber-500 gap-1">
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <div class="w-8 h-8 rounded-full bg-peach-100 flex items-center justify-center text-terracotta">
+                      <i data-lucide="quote" class="w-4 h-4"></i>
+                    </div>
+                  </div>
+                  <p class="text-xs sm:text-[13px] text-slatewarm-800 leading-relaxed italic mb-6">
+                    "Visited for Dental Implant Fixing. Dr. Gauri is very professional. All consultations are pre-planned. She explains the cause and procedure in detail including personal care required to avoid recurring issues. Carried out with minimal discomfort!"
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-peach-200/80 flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-full bg-peach-200 text-terracotta font-bold text-xs flex items-center justify-center shrink-0">
+                    S
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-slatewarm-900">Sujit Padhye</h4>
+                    <p class="text-[11px] text-terracotta font-semibold">Dental Implant Fixing</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3: Vijay Patel -->
+            <div class="w-full md:w-1/2 lg:w-1/3 shrink-0 px-3">
+              <div class="glass-peach-card rounded-3xl p-7 flex flex-col justify-between h-full min-h-[300px] relative overflow-hidden group">
+                <div>
+                  <div class="flex items-center justify-between mb-5">
+                    <div class="flex text-amber-500 gap-1">
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <div class="w-8 h-8 rounded-full bg-peach-100 flex items-center justify-center text-terracotta">
+                      <i data-lucide="quote" class="w-4 h-4"></i>
+                    </div>
+                  </div>
+                  <p class="text-xs sm:text-[13px] text-slatewarm-800 leading-relaxed italic mb-6">
+                    "I wanted to express my gratitude for the care provided during my treatments. Professionalism, expertise and genuine concern for well-being made each visit a positive, reassuring experience."
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-peach-200/80 flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-full bg-peach-200 text-terracotta font-bold text-xs flex items-center justify-center shrink-0">
+                    V
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-slatewarm-900">Vijay Patel</h4>
+                    <p class="text-[11px] text-terracotta font-semibold">Visited for Gum Bleeding Care</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4: Verified Patient -->
+            <div class="w-full md:w-1/2 lg:w-1/3 shrink-0 px-3">
+              <div class="glass-peach-card rounded-3xl p-7 flex flex-col justify-between h-full min-h-[300px] relative overflow-hidden group">
+                <div>
+                  <div class="flex items-center justify-between mb-5">
+                    <div class="flex text-amber-500 gap-1">
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <div class="w-8 h-8 rounded-full bg-peach-100 flex items-center justify-center text-terracotta">
+                      <i data-lucide="quote" class="w-4 h-4"></i>
+                    </div>
+                  </div>
+                  <p class="text-xs sm:text-[13px] text-slatewarm-800 leading-relaxed italic mb-6">
+                    "I have been visiting Dr. Srinidhi S. R. and Dr. Gauri for 15 years. They explain dental problems clearly and give good, honest advice. Totally satisfied with their expertise and gentle hands."
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-peach-200/80 flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-full bg-peach-200 text-terracotta font-bold text-xs flex items-center justify-center shrink-0">
+                    P
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-slatewarm-900">Verified Patient</h4>
+                    <p class="text-[11px] text-terracotta font-semibold">15+ Year Loyal Family</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 5: K. Deshmukh -->
+            <div class="w-full md:w-1/2 lg:w-1/3 shrink-0 px-3">
+              <div class="glass-peach-card rounded-3xl p-7 flex flex-col justify-between h-full min-h-[300px] relative overflow-hidden group">
+                <div>
+                  <div class="flex items-center justify-between mb-5">
+                    <div class="flex text-amber-500 gap-1">
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <div class="w-8 h-8 rounded-full bg-peach-100 flex items-center justify-center text-terracotta">
+                      <i data-lucide="quote" class="w-4 h-4"></i>
+                    </div>
+                  </div>
+                  <p class="text-xs sm:text-[13px] text-slatewarm-800 leading-relaxed italic mb-6">
+                    "Had severe toothache and got my RCT done by Dr. Srinidhi. Zero pain throughout the procedure and he explained the post-treatment cap choices very objectively without pushing high costs."
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-peach-200/80 flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-full bg-peach-200 text-terracotta font-bold text-xs flex items-center justify-center shrink-0">
+                    K
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-slatewarm-900">K. Deshmukh</h4>
+                    <p class="text-[11px] text-terracotta font-semibold">Root Canal Treatment</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 6: Ananya R. -->
+            <div class="w-full md:w-1/2 lg:w-1/3 shrink-0 px-3">
+              <div class="glass-peach-card rounded-3xl p-7 flex flex-col justify-between h-full min-h-[300px] relative overflow-hidden group">
+                <div>
+                  <div class="flex items-center justify-between mb-5">
+                    <div class="flex text-amber-500 gap-1">
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                      <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <div class="w-8 h-8 rounded-full bg-peach-100 flex items-center justify-center text-terracotta">
+                      <i data-lucide="quote" class="w-4 h-4"></i>
+                    </div>
+                  </div>
+                  <p class="text-xs sm:text-[13px] text-slatewarm-800 leading-relaxed italic mb-6">
+                    "Dr. Ashish Chinchanikar took great care of my daughter's teeth alignment. The appointments were always on schedule, no crowding in the waiting area, and wonderful results."
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-peach-200/80 flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-full bg-peach-200 text-terracotta font-bold text-xs flex items-center justify-center shrink-0">
+                    A
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-slatewarm-900">Ananya R.</h4>
+                    <p class="text-[11px] text-terracotta font-semibold">Orthodontic Alignment</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Carousel Pagination Dots -->
+        <div class="flex items-center justify-center gap-2 mt-8" id="testimonialDots"></div>
+
+        <!-- Practo Read More Callout -->
+        <div class="mt-12 text-center">
+          <a 
+            href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="glass-practo-feedback-btn inline-flex items-center gap-2.5 text-xs uppercase tracking-wider font-bold px-7 py-3 rounded-full transition-all group"
+          >
+            <i data-lucide="message-square-heart" class="w-4 h-4 text-terracotta group-hover:scale-110 transition-transform"></i>
+            <span>Read All 257+ Patient Feedback on Practo Profile</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 text-terracotta group-hover:translate-x-0.5 transition-transform"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Clinical Treatment Guide Section -->
+    <section id="fees" class="py-24 relative">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="glass-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+          
+          <div class="text-center max-w-xl mx-auto mb-10">
+            <span class="text-xs uppercase tracking-widest text-terracotta font-bold">Procedure Details</span>
+            <h2 class="font-editorial text-3xl sm:text-4xl text-slatewarm-900 mt-2 font-bold">
+              Treatment Guide
+            </h2>
+            <p class="text-xs sm:text-sm text-slatewarm-700 mt-2.5 leading-relaxed">
+              A concise breakdown of duration, clinical techniques, and recovery for our primary in-clinic procedures. Exact treatment plans and pricing are tailored during your initial consultation (<span class="font-bold text-slatewarm-900">₹500</span>).
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
+            
+            <!-- Floating Responsive Glassmorphic Treatment Selector (Left / Tabs) -->
+            <div class="lg:col-span-5 space-y-2.5" role="tablist" aria-label="Select Treatment">
+              <label class="block text-[11px] font-bold uppercase tracking-wider text-slatewarm-900 mb-1">Select Procedure</label>
+              
+              <!-- 1. Root Canal Treatment -->
+              <button 
+                type="button" 
+                class="treatment-guide-tab glass-treatment-selector active w-full p-3.5 rounded-2xl text-left flex items-center justify-between group"
+                data-guide="rct"
+                role="tab"
+                aria-selected="true"
+              >
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-xl bg-peach-200/90 text-terracotta flex items-center justify-center shrink-0 shadow-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-xs sm:text-sm font-bold text-slatewarm-900 leading-snug">Root Canal Treatment</div>
+                    <div class="text-[10px] text-slatewarm-600 font-medium">Biological Endodontics</div>
+                  </div>
+                </div>
+                <svg class="w-4 h-4 text-terracotta transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </button>
+
+              <!-- 2. Ceramic Crowns & Bridges -->
+              <button 
+                type="button" 
+                class="treatment-guide-tab glass-treatment-selector w-full p-3.5 rounded-2xl text-left flex items-center justify-between group font-semibold text-slatewarm-800"
+                data-guide="crown"
+                role="tab"
+                aria-selected="false"
+              >
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-xl bg-peach-100/80 text-terracotta flex items-center justify-center shrink-0 shadow-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-xs sm:text-sm font-bold text-slatewarm-900 leading-snug">Ceramic Crowns &amp; Bridges</div>
+                    <div class="text-[10px] text-slatewarm-600 font-medium">Metal-Free Restorations</div>
+                  </div>
+                </div>
+                <svg class="w-4 h-4 text-slatewarm-400 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </button>
+
+              <!-- 3. Dental Implants -->
+              <button 
+                type="button" 
+                class="treatment-guide-tab glass-treatment-selector w-full p-3.5 rounded-2xl text-left flex items-center justify-between group font-semibold text-slatewarm-800"
+                data-guide="implant"
+                role="tab"
+                aria-selected="false"
+              >
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-xl bg-peach-100/80 text-terracotta flex items-center justify-center shrink-0 shadow-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-xs sm:text-sm font-bold text-slatewarm-900 leading-snug">Dental Implants</div>
+                    <div class="text-[10px] text-slatewarm-600 font-medium">Permanent Tooth Replacement</div>
+                  </div>
+                </div>
+                <svg class="w-4 h-4 text-slatewarm-400 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </button>
+
+              <!-- 4. Teeth Cleaning & Polishing -->
+              <button 
+                type="button" 
+                class="treatment-guide-tab glass-treatment-selector w-full p-3.5 rounded-2xl text-left flex items-center justify-between group font-semibold text-slatewarm-800"
+                data-guide="cleaning"
+                role="tab"
+                aria-selected="false"
+              >
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-xl bg-peach-100/80 text-terracotta flex items-center justify-center shrink-0 shadow-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-xs sm:text-sm font-bold text-slatewarm-900 leading-snug">Teeth Cleaning &amp; Polishing</div>
+                    <div class="text-[10px] text-slatewarm-600 font-medium">Ultrasonic Prophylaxis</div>
+                  </div>
+                </div>
+                <svg class="w-4 h-4 text-slatewarm-400 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </button>
+
+              <!-- 5. In-Clinic Consultation -->
+              <button 
+                type="button" 
+                class="treatment-guide-tab glass-treatment-selector w-full p-3.5 rounded-2xl text-left flex items-center justify-between group font-semibold text-slatewarm-800"
+                data-guide="consult"
+                role="tab"
+                aria-selected="false"
+              >
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-xl bg-peach-100/80 text-terracotta flex items-center justify-center shrink-0 shadow-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-xs sm:text-sm font-bold text-slatewarm-900 leading-snug">In-Clinic Consultation</div>
+                    <div class="text-[10px] text-slatewarm-600 font-medium">Consultation Fee: ₹500</div>
+                  </div>
+                </div>
+                <svg class="w-4 h-4 text-slatewarm-400 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              </button>
+
+            </div>
+
+            <!-- Detailed Guide Display (Right) -->
+            <div id="treatmentGuideDisplay" class="lg:col-span-7 bg-white/70 backdrop-blur-md rounded-2xl p-5 sm:p-6 border border-peach-200/90 shadow-lg flex flex-col justify-between h-full">
+              <div>
+                <!-- Header Badge & Consultation Fee -->
+                <div class="flex items-center justify-between gap-3 flex-wrap mb-3">
+                  <span class="text-[10px] uppercase font-bold tracking-wider px-3 py-1 bg-peach-100 text-terracotta rounded-full border border-peach-300/80">
+                    Endodontics • Preservation
+                  </span>
+                  <span class="text-xs font-bold text-slatewarm-800">
+                    Consultation: <span class="text-terracotta font-extrabold">₹500</span>
+                  </span>
+                </div>
+
+                <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-slatewarm-900 mb-2">
+                  Root Canal Treatment (RCT)
+                </h3>
+                
+                <p class="text-xs sm:text-sm text-slatewarm-700 leading-relaxed mb-4">
+                  Targeted biological therapy to eliminate deep pulp infection and preserve your natural tooth root without pain, utilizing single-sitting rotary endodontics.
+                </p>
+
+                <!-- 3 Quick Overview Pills -->
+                <div class="grid grid-cols-3 gap-2.5 mb-4">
+                  <div class="bg-white/80 rounded-xl p-2.5 border border-peach-200/80 text-center shadow-xs">
+                    <span class="block text-[10px] text-slatewarm-600 font-semibold uppercase tracking-wider">Duration</span>
+                    <span class="font-bold text-xs sm:text-sm text-slatewarm-900 mt-0.5 block">45–60 Mins</span>
+                  </div>
+                  <div class="bg-white/80 rounded-xl p-2.5 border border-peach-200/80 text-center shadow-xs">
+                    <span class="block text-[10px] text-slatewarm-600 font-semibold uppercase tracking-wider">Technique</span>
+                    <span class="font-bold text-xs sm:text-sm text-slatewarm-900 mt-0.5 block">Rotary System</span>
+                  </div>
+                  <div class="bg-white/80 rounded-xl p-2.5 border border-peach-200/80 text-center shadow-xs">
+                    <span class="block text-[10px] text-slatewarm-600 font-semibold uppercase tracking-wider">Recovery</span>
+                    <span class="font-bold text-xs sm:text-sm text-slatewarm-900 mt-0.5 block">Same Day</span>
+                  </div>
+                </div>
+
+                <!-- Highlights Bullet List -->
+                <div class="space-y-2 mb-4 text-xs text-slatewarm-700">
+                  <div class="flex items-center gap-2.5">
+                    <div class="w-1.5 h-1.5 rounded-full bg-terracotta shrink-0"></div>
+                    <span>Single-sitting rotary endodontics with precision digital apex locators</span>
+                  </div>
+                  <div class="flex items-center gap-2.5">
+                    <div class="w-1.5 h-1.5 rounded-full bg-terracotta shrink-0"></div>
+                    <span>Biocompatible 3D canal sealing preventing recurrent infection</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom CTA Button -->
+              <div class="pt-3 border-t border-peach-200/80 mt-auto">
+                <a 
+                  href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  class="w-full py-3 bg-terracotta hover:bg-terracotta-hover text-white rounded-xl text-xs uppercase font-bold tracking-wider shadow-md shadow-terracotta/25 transition-all flex items-center justify-center gap-2 group"
+                >
+                  <span>Schedule Consultation on Practo</span>
+                  <svg class="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <script>
+        (function() {
+          const guideData = {
+            rct: {
+              badge: "Endodontics • Preservation",
+              title: "Root Canal Treatment (RCT)",
+              desc: "Targeted biological therapy to eliminate deep pulp infection and preserve your natural tooth root without pain, utilizing single-sitting rotary endodontics.",
+              pills: [
+                { label: "Duration", value: "45–60 Mins" },
+                { label: "Technique", value: "Rotary System" },
+                { label: "Recovery", value: "Same Day" }
+              ],
+              highlights: [
+                "Single-sitting rotary endodontics with precision digital apex locators",
+                "Biocompatible 3D canal sealing preventing recurrent infection"
+              ]
+            },
+            crown: {
+              badge: "Restorative • CAD-CAM",
+              title: "Ceramic Crowns & Bridges",
+              desc: "Metal-free zirconia and porcelain ceramic restorations engineered to protect compromised teeth and restore chewing strength.",
+              pills: [
+                { label: "Duration", value: "30–45 Mins" },
+                { label: "Technique", value: "CAD-CAM Zirconia" },
+                { label: "Recovery", value: "Immediate" }
+              ],
+              highlights: [
+                "High-precision digital optical scans for seamless margin fit",
+                "Biocompatible ceramic matching natural enamel translucency"
+              ]
+            },
+            implant: {
+              badge: "Implantology • Permanent",
+              title: "Dental Implants",
+              desc: "Permanent tooth replacement integrating medical-grade titanium fixtures directly into the jawbone without modifying adjacent teeth.",
+              pills: [
+                { label: "Duration", value: "45–60 Mins" },
+                { label: "Technique", value: "Titanium Fixture" },
+                { label: "Recovery", value: "1–2 Days" }
+              ],
+              highlights: [
+                "Pre-surgical 3D bone mapping and guided implant placement",
+                "Restored with custom crown for lifelong chewing stability"
+              ]
+            },
+            cleaning: {
+              badge: "Preventive Care • Hygiene",
+              title: "Teeth Cleaning & Polishing",
+              desc: "Gentle ultrasonic scaling and enamel polishing to clear stubborn plaque, tartar, and surface stains for optimal gum health.",
+              pills: [
+                { label: "Duration", value: "30–40 Mins" },
+                { label: "Technique", value: "Ultrasonic Scaling" },
+                { label: "Recovery", value: "Immediate" }
+              ],
+              highlights: [
+                "Ultrasonic tartar debridement reaching beneath gum lines",
+                "Air-polishing removing coffee, tea, and tobacco stains"
+              ]
+            },
+            consult: {
+              badge: "Diagnosis • Evaluation",
+              title: "In-Clinic Consultation",
+              desc: "A comprehensive diagnostic evaluation of your dental health, symptoms, and digital X-rays to plan your personalized treatment.",
+              pills: [
+                { label: "Duration", value: "20–30 Mins" },
+                { label: "Scope", value: "Exam & X-Ray" },
+                { label: "Clinic Fee", value: "₹500" }
+              ],
+              highlights: [
+                "Complete intraoral examination and digital X-ray diagnosis",
+                "Clear written treatment roadmap with transparent options"
+              ]
+            }
+          };
+
+          const tabs = document.querySelectorAll('.treatment-guide-tab');
+          const display = document.getElementById('treatmentGuideDisplay');
+
+          function renderGuide(key) {
+            const item = guideData[key];
+            if (!item || !display) return;
+
+            display.innerHTML = `
+              <div>
+                <div class="flex items-center justify-between gap-3 flex-wrap mb-3">
+                  <span class="text-[10px] uppercase font-bold tracking-wider px-3 py-1 bg-peach-100 text-terracotta rounded-full border border-peach-300/80">
+                    ${item.badge}
+                  </span>
+                  <span class="text-xs font-bold text-slatewarm-800">
+                    Consultation: <span class="text-terracotta font-extrabold">₹500</span>
+                  </span>
+                </div>
+
+                <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-slatewarm-900 mb-2">
+                  ${item.title}
+                </h3>
+                
+                <p class="text-xs sm:text-sm text-slatewarm-700 leading-relaxed mb-4">
+                  ${item.desc}
+                </p>
+
+                <div class="grid grid-cols-3 gap-2.5 mb-4">
+                  ${item.pills.map(p => `
+                    <div class="bg-white/80 rounded-xl p-2.5 border border-peach-200/80 text-center shadow-xs">
+                      <span class="block text-[10px] text-slatewarm-600 font-semibold uppercase tracking-wider">${p.label}</span>
+                      <span class="font-bold text-xs sm:text-sm text-slatewarm-900 mt-0.5 block">${p.value}</span>
+                    </div>
+                  `).join('')}
+                </div>
+
+                <div class="space-y-2 mb-4 text-xs text-slatewarm-700">
+                  ${item.highlights.map(h => `
+                    <div class="flex items-center gap-2.5">
+                      <div class="w-1.5 h-1.5 rounded-full bg-terracotta shrink-0"></div>
+                      <span>${h}</span>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <div class="pt-3 border-t border-peach-200/80 mt-auto">
+                <a 
+                  href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  class="w-full py-3 bg-terracotta hover:bg-terracotta-hover text-white rounded-xl text-xs uppercase font-bold tracking-wider shadow-md shadow-terracotta/25 transition-all flex items-center justify-center gap-2 group"
+                >
+                  <span>Schedule Consultation on Practo</span>
+                  <svg class="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
+              </div>
+            `;
+          }
+
+          tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+              const key = tab.getAttribute('data-guide');
+              tabs.forEach(t => {
+                t.classList.remove('active');
+                t.setAttribute('aria-selected', 'false');
+                const arrow = t.querySelector('svg:last-child');
+                if (arrow) {
+                  arrow.classList.remove('text-terracotta');
+                  arrow.classList.add('text-slatewarm-400');
+                }
+              });
+
+              tab.classList.add('active');
+              tab.setAttribute('aria-selected', 'true');
+              const arrow = tab.querySelector('svg:last-child');
+              if (arrow) {
+                arrow.classList.add('text-terracotta');
+                arrow.classList.remove('text-slatewarm-400');
+              }
+
+              renderGuide(key);
+            });
+          });
+        })();
+      </script>
+    </section>
+
+    <!-- Clinic Overview & Details Section -->
+    <section id="clinic-info" class="py-20 bg-white/60 border-t border-peach-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-xl mx-auto mb-14">
+          <span class="text-xs uppercase tracking-widest text-terracotta font-bold">Clinic Overview</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl text-slatewarm-900 mt-2 font-bold">
+            to be replaced with CLINIC OVERVIEW
+          </h2>
+          <p class="text-xs sm:text-sm text-slatewarm-700 mt-2">
+            SDC, Strict Asepsis protocols that includes indiviual packaged and stored instruments and use of disposable instruments wherever possible. SDC also uses minimal radiation exposure with digital radiography. SDC uses newer techniques of digital dentistry for achieveing precision in surgical, asthetic and prosthetic procedures.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <!-- Box 1: Address & Landmark -->
+          <div class="glass-card rounded-3xl p-7">
+            <div class="w-11 h-11 rounded-xl bg-peach-100 flex items-center justify-center text-terracotta mb-5">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-editorial text-xl font-bold text-slatewarm-900 mb-2">Clinic Address</h3>
+            <p class="text-xs text-slatewarm-700 leading-relaxed">
+              #8, Vithai Plaza, Opposite Vandevi Mandir,<br>
+              Karve Nagar, Hingne Budrukh,<br>
+              Pune, Maharashtra 411052
+            </p>
+            <div class="mt-4 pt-4 border-t border-peach-200 flex items-center justify-between">
+              <span class="text-[11px] font-bold text-terracotta">Landmark: Opp. Vandevi Mandir</span>
+              <a 
+                href="https://www.google.com/maps/place/Srinidhi+Dental+Clinic/@18.4915073,73.8128955,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc2bfe79aaaaaab:0x533a1a8ba4f8016e!8m2!3d18.4915022!4d73.8154704!16s%2Fg%2F1tfm532h?entry=ttu&amp;g_ep=EgoyMDI2MTAwNy4wIKXMDSoASAFQAw%3D%3D" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                class="text-[11px] font-bold text-slatewarm-800 hover:text-terracotta flex items-center gap-1 transition-colors"
+              >
+                <span>View on Maps</span>
+                <i data-lucide="external-link" class="w-3 h-3 text-terracotta"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Box 2: Operating Timings -->
+          <div class="glass-card rounded-3xl p-7">
+            <div class="w-11 h-11 rounded-xl bg-peach-100 flex items-center justify-center text-terracotta mb-5">
+              <i data-lucide="clock" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-editorial text-xl font-bold text-slatewarm-900 mb-2">Consultation Hours</h3>
+            <ul class="text-xs text-slatewarm-700 space-y-2">
+              <li class="flex justify-between font-medium">
+                <span>Monday – Saturday:</span>
+                <span class="font-bold text-slatewarm-900">10:00 AM – 6:30 PM</span>
+              </li>
+              <li class="flex justify-between text-slatewarm-700">
+                <span>Dr. Srinidhi S.R. (RCT):</span>
+                <span>03:30 PM – 06:30 PM</span>
+              </li>
+              <li class="flex justify-between text-slatewarm-700">
+                <span>Dr. Gauri Srinidhi:</span>
+                <span>10:00 AM – 06:00 PM</span>
+              </li>
+              <li class="flex justify-between pt-2 border-t border-peach-200 text-terracotta font-semibold">
+                <span>Sunday:</span>
+                <span>Closed</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Box 3: Facilities & Amenities -->
+          <div class="glass-card rounded-3xl p-7">
+            <div class="w-11 h-11 rounded-xl bg-peach-100 flex items-center justify-center text-terracotta mb-5">
+              <i data-lucide="sparkle" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-editorial text-xl font-bold text-slatewarm-900 mb-2">Clinic Facilities</h3>
+            <ul class="text-xs text-slatewarm-700 space-y-2">
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                <span>3 State-of-the-art Dental Operatory Chairs</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                <span>Strict Asepsis &amp; Autoclave Sterilization</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                <span>Low-radiation Digital Radiography (X-Ray)</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                <span>SMS reminder &amp; appointment update system</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Google Maps Plugin Card -->
+        <div class="mt-10 glass-card rounded-3xl p-6 sm:p-8 overflow-hidden shadow-xl">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-6">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-peach-100 text-xs font-bold text-terracotta mb-2">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                <span>Google Maps Location</span>
+              </div>
+              <h3 class="font-editorial text-2xl font-bold text-slatewarm-900">Find Srinidhi Dental Clinic in Karve Nagar</h3>
+              <p class="text-xs text-slatewarm-700 mt-1">
+                Opposite Vandevi Mandir, #8 Vithai Plaza, Hingne Budrukh, Pune, Maharashtra 411052
+              </p>
+            </div>
+            
+            <a 
+              href="https://www.google.com/maps/place/Srinidhi+Dental+Clinic/@18.4915073,73.8128955,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc2bfe79aaaaaab:0x533a1a8ba4f8016e!8m2!3d18.4915022!4d73.8154704!16s%2Fg%2F1tfm532h?entry=ttu&amp;g_ep=EgoyMDI2MTAwNy4wIKXMDSoASAFQAw%3D%3D" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-white text-xs font-bold uppercase tracking-wider shadow-md shadow-terracotta/25 hover:shadow-lg transition-all self-start lg:self-center shrink-0 group active:scale-95"
+            >
+              <i data-lucide="navigation" class="w-4 h-4"></i>
+              <span>Get Directions on Google Maps</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+            </a>
+          </div>
+
+          <!-- Responsive Interactive Map Embed -->
+          <div class="w-full h-[360px] sm:h-[420px] rounded-2xl overflow-hidden border border-peach-200 shadow-inner bg-peach-50 relative group">
+            <a 
+              href="https://www.google.com/maps/place/Srinidhi+Dental+Clinic/@18.4915073,73.8128955,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc2bfe79aaaaaab:0x533a1a8ba4f8016e!8m2!3d18.4915022!4d73.8154704!16s%2Fg%2F1tfm532h?entry=ttu&amp;g_ep=EgoyMDI2MTAwNy4wIKXMDSoASAFQAw%3D%3D" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="block w-full h-full relative cursor-pointer"
+              title="Open Srinidhi Dental Clinic on Google Maps"
+            >
+              <img 
+                src="images/google_map_embed.png" 
+                alt="Srinidhi Dental Clinic Google Maps Location" 
+                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.01]"
+              >
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Patient FAQs & Schedule Visit Section -->
+    <section id="faqs" class="py-20 relative">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center mb-12">
+          <span class="text-xs uppercase tracking-widest text-terracotta font-bold">Frequently Asked Questions</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl text-slatewarm-900 mt-2 font-bold">
+            Patient Enquiries &amp; Answers
+          </h2>
+        </div>
+
+        <div class="space-y-4 mb-14">
+          
+          <div class="glass-card rounded-2xl overflow-hidden">
+            <button 
+              type="button"
+              class="faq-toggle-btn w-full p-5 text-left flex justify-between items-center font-bold text-xs sm:text-sm text-slatewarm-900 hover:text-terracotta transition-colors"
+              aria-expanded="false"
+              aria-controls="faq1"
+            >
+              <span>How can I book an appointment with Dr. Srinidhi S. R. or Dr. Gauri?</span>
+              <i data-lucide="plus" class="w-4 h-4 text-terracotta transition-transform duration-300"></i>
+            </button>
+            <div id="faq1" class="faq-content hidden px-5 pb-5 text-xs text-slatewarm-700 leading-relaxed border-t border-peach-200 pt-3">
+              You can easily view slots and book your in-clinic consultation directly through our official Practo page. Simply click any "Book on Practo" button across our website, and you can also call on  7709604281  during working hours.
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden">
+            <button 
+              type="button"
+              class="faq-toggle-btn w-full p-5 text-left flex justify-between items-center font-bold text-xs sm:text-sm text-slatewarm-900 hover:text-terracotta transition-colors"
+              aria-expanded="false"
+              aria-controls="faq2"
+            >
+              <span>What is the consultation fee at Srinidhi Dental Clinic?</span>
+              <i data-lucide="plus" class="w-4 h-4 text-terracotta transition-transform duration-300"></i>
+            </button>
+            <div id="faq2" class="faq-content hidden px-5 pb-5 text-xs text-slatewarm-700 leading-relaxed border-t border-peach-200 pt-3">
+              The initial checkup and consultation fee is ₹500.
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden">
+            <button 
+              type="button"
+              class="faq-toggle-btn w-full p-5 text-left flex justify-between items-center font-bold text-xs sm:text-sm text-slatewarm-900 hover:text-terracotta transition-colors"
+              aria-expanded="false"
+              aria-controls="faq3"
+            >
+              <span>Can Root Canal Treatment (RCT) be done in a single sitting?</span>
+              <i data-lucide="plus" class="w-4 h-4 text-terracotta transition-transform duration-300"></i>
+            </button>
+            <div id="faq3" class="faq-content hidden px-5 pb-5 text-xs text-slatewarm-700 leading-relaxed border-t border-peach-200 pt-3">
+              Yes, in many non-infected or vital cases, Dr. Srinidhi S. R. performs single-visit RCT with rotary endodontics. If infection is extensive, 2-3 short sittings ensure thorough sterilization of the canals.
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden">
+            <button 
+              type="button"
+              class="faq-toggle-btn w-full p-5 text-left flex justify-between items-center font-bold text-xs sm:text-sm text-slatewarm-900 hover:text-terracotta transition-colors"
+              aria-expanded="false"
+              aria-controls="faq4"
+            >
+              <span>What sterilization protocols are practiced?</span>
+              <i data-lucide="plus" class="w-4 h-4 text-terracotta transition-transform duration-300"></i>
+            </button>
+            <div id="faq4" class="faq-content hidden px-5 pb-5 text-xs text-slatewarm-700 leading-relaxed border-t border-peach-200 pt-3">
+              We strictly adhere to hospital-grade sterilization protocols with high-pressure vacuum autoclaving, disposable barrier pouches, and surface disinfection between every patient.
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Schedule Visit CTA Banner -->
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl p-8 sm:p-14 bg-gradient-to-r from-peach-300 via-peach-200 to-peach-100 text-slatewarm-900 shadow-xl border border-white flex flex-col lg:flex-row items-center justify-between gap-8">
+          
+          <div class="space-y-3 text-center lg:text-left">
+            <h2 class="font-editorial text-3xl sm:text-4xl font-bold leading-tight">Ready to Schedule Your In-Clinic Visit?</h2>
+            <p class="text-xs sm:text-sm text-slatewarm-700 max-w-lg">
+              Check real-time slot availability for Dr. Srinidhi S. R. or Dr. Gauri Srinidhi directly on Practo.
+            </p>
+          </div>
+
+          <a 
+            href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="px-8 py-4 rounded-full bg-terracotta hover:bg-terracotta-hover text-white font-bold text-xs uppercase tracking-wider shadow-xl shadow-terracotta/30 transition-all active:scale-95 shrink-0 flex items-center gap-2.5 group"
+          >
+            <span>Book In-Clinic Visit on Practo</span>
+            <i data-lucide="external-link" class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Comprehensive Footer -->
+  <footer class="bg-slatewarm-900 text-white pt-16 pb-12 border-t border-peach-200/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        
+        <!-- Brand Summary -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-peach-500 to-terracotta flex items-center justify-center text-white shadow-md shadow-terracotta/25 flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.6C14 1.5 17.5 1.5 19.5 3.2C21.5 4.8 22.5 7.8 22 11C21.5 14 19.8 17.5 18.5 20.8C18 22 17.2 23 15.8 23C14.6 23 14 21.8 13.8 19.8C13.5 16.5 13 13.8 12 13.8C11 13.8 10.5 16.5 10.2 19.8C10 21.8 9.4 23 8.2 23C6.8 23 6 22 5.5 20.8C4.2 17.5 2.5 14 2 11C1.5 7.8 2.5 4.8 4.5 3.2C6.5 1.5 10 1.5 12 2.6Z"/>
+              </svg>
+            </div>
+            <div>
+              <span class="text-base sm:text-lg md:text-xl font-editorial font-bold text-white tracking-tight uppercase block leading-tight">SRINIDHI DENTAL CLINIC</span>
+              <span class="text-[11px] sm:text-xs tracking-wider uppercase font-bold text-peach-300 block mt-0.5">Karve Nagar, Pune</span>
+            </div>
+          </div>
+          <p class="text-xs text-peach-100/75 leading-relaxed">
+            Founded on biological preservation, transparency, and clinical mastery. Serving families in Karve Nagar and Pune for over 16 years.
+          </p>
+          <div class="pt-2">
+            <a 
+              href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="inline-flex items-center gap-2 text-xs font-bold text-peach-300 hover:text-white transition-colors"
+            >
+              <span>View Verified Practo Profile</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Timings -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-peach-300">Clinic Timings</h4>
+          <ul class="text-xs space-y-2 text-peach-100/80">
+            <li class="flex justify-between"><span>Mon – Sat:</span> <span class="text-white font-bold">10:00 AM – 6:30 PM</span></li>
+            <li class="flex justify-between"><span>Dr. Srinidhi S.R.:</span> <span class="text-white">03:30 PM – 06:30 PM</span></li>
+            <li class="flex justify-between"><span>Dr. Gauri:</span> <span class="text-white">10:00 AM – 06:00 PM</span></li>
+            <li class="flex justify-between text-terracotta-light"><span>Sunday:</span> <span>Closed</span></li>
+          </ul>
+        </div>
+
+        <!-- Address -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-peach-300">Location</h4>
+          <p class="text-xs text-peach-100/80 leading-relaxed">
+            #8, Vithai Plaza, Opp. Vandevi Mandir,<br>
+            Karve Nagar, Hingne Budrukh,<br>
+            Pune, Maharashtra 411052
+          </p>
+          <p class="text-xs text-peach-300 font-semibold pt-1">
+            Consultation Fee: ₹500
+          </p>
+        </div>
+
+        <!-- Quick Practo Action -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-peach-300">Book In-Clinic</h4>
+          <p class="text-xs text-peach-100/80">
+            To view available doctor slots or consult on Practo, click below:
+          </p>
+          <a 
+            href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="w-full py-3 rounded-xl bg-terracotta hover:bg-terracotta-hover text-white text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg transition-all"
+          >
+            <span>Book on Practo</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-[11px] text-peach-200/50 gap-4">
+        <p>© 2026 Srinidhi Dental Clinic, Karve Nagar, Pune. All rights reserved.</p>
+        <p>Maharashtra State Dental Council Registered • Verified Practo Profile</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
