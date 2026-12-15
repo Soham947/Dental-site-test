@@ -95,6 +95,15 @@ document.addEventListener('DOMContentLoaded', () => {
   const sliderHandle = document.getElementById('sliderHandle');
 
   if (sliderContainer && beforeImageWrapper && sliderHandle) {
+    const beforeImg = beforeImageWrapper.querySelector('img');
+    const syncBeforeImgWidth = () => {
+      if (beforeImg) {
+        beforeImg.style.width = `${sliderContainer.clientWidth}px`;
+      }
+    };
+    syncBeforeImgWidth();
+    window.addEventListener('resize', syncBeforeImgWidth);
+
     let isSliding = false;
     let animationFrameId = null;
 
@@ -450,6 +459,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     carouselContainer.addEventListener('touchstart', (e) => {
       startX = e.touches[0].clientX;
+      currentX = startX;
       isSwiping = true;
       stopAutoRevolve();
     }, { passive: true });

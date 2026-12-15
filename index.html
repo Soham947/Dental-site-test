@@ -21,10 +21,10 @@
   <script src="https://cdn.tailwindcss.com"></script>
   
   <!-- Tailwind Theme Configuration (Externalized) -->
-  <script src="js/tailwind-config.js?v=3.4"></script>
+  <script src="js/tailwind-config.js?v=3.5"></script>
   
   <!-- Master Stylesheet (Separated CSS) -->
-  <link rel="stylesheet" href="css/style.css?v=3.4">
+  <link rel="stylesheet" href="css/style.css?v=3.5">
 
   <!-- Direct Embedded Glassmorphism Rules for Instant Styling & No Cache Lag -->
   <style>
@@ -133,7 +133,7 @@
   <script src="https://unpkg.com/lucide@latest"></script>
   
   <!-- Master Application Script (Separated JS) -->
-  <script src="js/main.js?v=3.4" defer></script>
+  <script src="js/main.js?v=3.5" defer></script>
 </head>
 <body class="relative antialiased selection:bg-peach-200 selection:text-terracotta">
 
@@ -145,19 +145,19 @@
   </div>
 
   <!-- Header Navigation -->
-  <header class="fixed top-0 inset-x-0 z-40 transition-all duration-300 py-2 sm:py-2.5 px-3 sm:px-5 lg:px-8" id="mainHeader">
-    <div id="headerNavbar" class="w-full max-w-[1300px] mx-auto flex items-center justify-between glass-nav rounded-xl sm:rounded-2xl px-3.5 sm:px-5 lg:px-6 py-2 sm:py-2.5 transition-all duration-300">
+  <header class="fixed top-0 inset-x-0 z-40 transition-all duration-300 py-2 sm:py-2.5 px-2.5 sm:px-5 lg:px-8" id="mainHeader">
+    <div id="headerNavbar" class="w-full max-w-[1300px] mx-auto flex items-center justify-between gap-2 glass-nav rounded-xl sm:rounded-2xl px-3 sm:px-5 lg:px-6 py-2 sm:py-2.5 transition-all duration-300">
       
       <!-- Clinic Brand -->
-      <a href="#" class="flex items-center gap-2.5 sm:gap-3 group flex-shrink-0" aria-label="Srinidhi Dental Clinic Home">
-        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-peach-500 to-terracotta flex items-center justify-center text-white shadow-md shadow-terracotta/25 group-hover:scale-105 transition-transform flex-shrink-0">
+      <a href="#" class="flex items-center gap-2 sm:gap-3 group min-w-0" aria-label="Srinidhi Dental Clinic Home">
+        <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-peach-500 to-terracotta flex items-center justify-center text-white shadow-md shadow-terracotta/25 group-hover:scale-105 transition-transform flex-shrink-0">
           <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 sm:w-5 sm:h-5 text-white flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12 2.6C14 1.5 17.5 1.5 19.5 3.2C21.5 4.8 22.5 7.8 22 11C21.5 14 19.8 17.5 18.5 20.8C18 22 17.2 23 15.8 23C14.6 23 14 21.8 13.8 19.8C13.5 16.5 13 13.8 12 13.8C11 13.8 10.5 16.5 10.2 19.8C10 21.8 9.4 23 8.2 23C6.8 23 6 22 5.5 20.8C4.2 17.5 2.5 14 2 11C1.5 7.8 2.5 4.8 4.5 3.2C6.5 1.5 10 1.5 12 2.6Z"/>
           </svg>
         </div>
-        <div class="flex-shrink-0">
-          <span class="text-xs sm:text-[13px] md:text-sm xl:text-base font-editorial font-bold text-slatewarm-900 tracking-tight uppercase block leading-tight whitespace-nowrap">SRINIDHI DENTAL CLINIC</span>
-          <span class="text-[10px] sm:text-[11px] tracking-wider uppercase font-bold text-terracotta block mt-0.5 whitespace-nowrap">Karve Nagar, Pune</span>
+        <div class="min-w-0">
+          <span class="text-[11px] sm:text-[13px] md:text-sm xl:text-base font-editorial font-bold text-slatewarm-900 tracking-tight uppercase block leading-tight whitespace-nowrap">SRINIDHI DENTAL CLINIC</span>
+          <span class="text-[9.5px] sm:text-[11px] tracking-wider uppercase font-bold text-terracotta block mt-0.5 whitespace-nowrap">Karve Nagar, Pune</span>
         </div>
       </a>
 
@@ -172,14 +172,15 @@
       </nav>
 
       <!-- Primary Action: Call Now Button -->
-      <div class="flex items-center gap-2 sm:gap-2.5 flex-shrink-0">
+      <div class="flex items-center gap-1.5 sm:gap-2.5 flex-shrink-0">
         <a 
           href="tel:+919822000000" 
-          class="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-bold bg-terracotta hover:bg-terracotta-hover text-white px-3.5 sm:px-4 xl:px-5 py-2 rounded-full shadow-md shadow-terracotta/30 hover:shadow-lg hover:shadow-terracotta/40 transition-all active:scale-95 group flex-shrink-0 whitespace-nowrap"
+          class="inline-flex items-center gap-1.5 sm:gap-2 text-[11px] sm:text-xs uppercase tracking-wider font-bold bg-terracotta hover:bg-terracotta-hover text-white px-2.5 sm:px-4 xl:px-5 py-1.5 sm:py-2 rounded-full shadow-md shadow-terracotta/30 hover:shadow-lg hover:shadow-terracotta/40 transition-all active:scale-95 group flex-shrink-0 whitespace-nowrap"
           aria-label="Call Srinidhi Dental Clinic"
         >
           <i data-lucide="phone" class="w-3.5 h-3.5"></i>
-          <span>Call Now</span>
+          <span class="hidden sm:inline">Call Now</span>
+          <span class="sm:hidden">Call</span>
         </a>
 
         <!-- Mobile Menu Trigger -->
@@ -196,14 +197,14 @@
     </div>
 
     <!-- Mobile Drawer Navigation -->
-    <div id="mobileMenu" class="lg:hidden hidden mt-2 glass-nav rounded-2xl p-5 shadow-xl border border-peach-200 transition-all">
-      <div class="flex flex-col gap-3.5 text-sm font-semibold text-slatewarm-800">
-        <a href="#about" class="py-1 hover:text-terracotta">Doctors</a>
-        <a href="#specialities" class="py-1 hover:text-terracotta">Treatments &amp; Surgeries</a>
-        <a href="#transformation" class="py-1 hover:text-terracotta">Smile Transformation</a>
-        <a href="#testimonials" class="py-1 hover:text-terracotta">Patient Stories (257+)</a>
-        <a href="#fees" class="py-1 hover:text-terracotta">Treatment Guide</a>
-        <a href="#clinic-info" class="py-1 hover:text-terracotta">Timings &amp; Location</a>
+    <div id="mobileMenu" class="lg:hidden hidden mt-2 glass-nav rounded-2xl p-5 shadow-xl border border-peach-200 transition-all max-h-[calc(100vh-5.5rem)] overflow-y-auto">
+      <div class="flex flex-col gap-2.5 text-sm font-semibold text-slatewarm-800">
+        <a href="#about" class="py-2 hover:text-terracotta">Doctors</a>
+        <a href="#specialities" class="py-2 hover:text-terracotta">Treatments &amp; Surgeries</a>
+        <a href="#transformation" class="py-2 hover:text-terracotta">Smile Transformation</a>
+        <a href="#testimonials" class="py-2 hover:text-terracotta">Patient Stories (257+)</a>
+        <a href="#fees" class="py-2 hover:text-terracotta">Treatment Guide</a>
+        <a href="#clinic-info" class="py-2 hover:text-terracotta">Timings &amp; Location</a>
         <div class="pt-3 border-t border-peach-200">
           <a 
             href="tel:+919822000000" 
@@ -219,27 +220,27 @@
 
   <main>
     <!-- Hero Section -->
-    <section class="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden">
+    <section class="relative pt-24 pb-14 sm:pt-28 sm:pb-20 md:pt-36 md:pb-28 overflow-hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
           
           <!-- Hero Copywriting -->
-          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-            <h1 class="font-editorial text-4xl sm:text-6xl lg:text-[4rem] font-bold leading-[1.1] text-slatewarm-900">
-            Gentle and personalized dental care based on digital precision and backed by over <span class="italic text-terracotta font-semibold underline decoration-peach-300 decoration-wavy underline-offset-8">five decades</span> of combined experience.
+          <div class="lg:col-span-7 space-y-5 sm:space-y-6 text-left max-w-2xl mx-auto lg:mx-0 lg:max-w-none">
+            <h1 class="font-editorial text-[1.9rem] sm:text-[2.75rem] md:text-5xl lg:text-[3.25rem] xl:text-[3.65rem] font-bold leading-[1.24] tracking-[-0.01em] text-slatewarm-900 max-w-2xl">
+              Gentle and personalized dental care based on digital precision and backed by over <span class="italic text-terracotta font-semibold squiggly-underline">five decades</span> of combined experience.
             </h1>
 
-            <p class="text-base sm:text-lg text-slatewarm-700 max-w-xl mx-auto lg:mx-0 font-light leading-relaxed">
+            <p class="text-[15px] sm:text-lg text-slatewarm-700 max-w-2xl font-light leading-relaxed">
               Co-Founded by two dedicated dental specialists, Dr. Srinidhi S R, Restorative dentist and senior Endodontist, who specializes in single-vist root canal treatment and Dr. Gauri Srinidhi, Periodontist and Implantologist with special interest in full mouth rehabilitation.
             </p>
 
             <!-- CTA Buttons -->
-            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-start gap-3 sm:gap-4 pt-1 sm:pt-2">
               <a 
                 href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-terracotta/30 hover:shadow-xl hover:shadow-terracotta/40 transition-all flex items-center justify-center gap-2.5 group"
+                class="w-full sm:w-auto px-7 sm:px-8 py-3.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-terracotta/30 hover:shadow-xl hover:shadow-terracotta/40 transition-all flex items-center justify-center gap-2.5 group"
               >
                 <span>Book In-Clinic Visit on Practo</span>
                 <i data-lucide="external-link" class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
@@ -252,68 +253,68 @@
             </div>
 
             <!-- Practo Verified Metrics -->
-            <div class="grid grid-cols-3 gap-2 sm:gap-4 pt-6 max-w-lg mx-auto lg:mx-0 border-t border-peach-200">
-              <div class="text-center lg:text-left">
-                <div class="h-9 sm:h-10 flex items-center justify-center lg:justify-start gap-1">
-                  <span class="text-2xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">5.0</span>
-                  <i data-lucide="star" class="w-4 h-4 fill-amber-500 text-amber-500 shrink-0 translate-y-[2px]"></i>
+            <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-5 sm:pt-6 max-w-xl border-t border-peach-200">
+              <div class="text-left">
+                <div class="h-8 sm:h-10 flex items-center justify-start gap-1">
+                  <span class="text-xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">5.0</span>
+                  <i data-lucide="star" class="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-amber-500 text-amber-500 shrink-0 translate-y-[1px]"></i>
                 </div>
-                <p class="text-[11px] text-slatewarm-700 font-semibold mt-1 leading-snug">257+ Practo Stories</p>
+                <p class="text-[11px] sm:text-xs text-slatewarm-700 font-semibold mt-1 leading-snug">257+ Practo Stories</p>
               </div>
-              <div class="text-center lg:text-left">
-                <div class="h-9 sm:h-10 flex items-center justify-center lg:justify-start">
-                  <span class="text-2xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">30</span>
-                  <span class="text-2xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">+</span>
+              <div class="text-left">
+                <div class="h-8 sm:h-10 flex items-center justify-start">
+                  <span class="text-xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">30</span>
+                  <span class="text-xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">+</span>
                 </div>
-                <p class="text-[11px] text-slatewarm-700 font-semibold mt-1 leading-snug">Years Clinical Experience</p>
+                <p class="text-[11px] sm:text-xs text-slatewarm-700 font-semibold mt-1 leading-snug">Years Clinical Experience</p>
               </div>
-              <div class="text-center lg:text-left">
-                <div class="h-9 sm:h-10 flex items-center justify-center lg:justify-start">
-                  <span class="text-2xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">98</span>
-                  <span class="text-2xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">%</span>
+              <div class="text-left">
+                <div class="h-8 sm:h-10 flex items-center justify-start">
+                  <span class="text-xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">98</span>
+                  <span class="text-xl sm:text-3xl font-serif font-bold text-slatewarm-900 leading-none">%</span>
                 </div>
-                <p class="text-[11px] text-slatewarm-700 font-semibold mt-1 leading-snug">Patient Recommendation</p>
+                <p class="text-[11px] sm:text-xs text-slatewarm-700 font-semibold mt-1 leading-snug">Patient Recommendation</p>
               </div>
             </div>
           </div>
 
           <!-- Hero Visual Representation -->
           <div class="lg:col-span-5 relative flex justify-center">
-            <div class="relative w-full max-w-md aspect-[4/5] rounded-[2.5rem] p-3.5 glass-card shadow-2xl">
-              <div class="w-full h-full rounded-[2rem] overflow-hidden relative group">
+            <div class="relative w-full max-w-sm sm:max-w-md aspect-[4/5] rounded-[2rem] sm:rounded-[2.5rem] p-2.5 sm:p-3.5 glass-card shadow-2xl">
+              <div class="w-full h-full rounded-[1.5rem] sm:rounded-[2rem] overflow-hidden relative group">
                 <img 
                   src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80" 
                   alt="Modern Dental Operatory" 
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   onerror="this.src='https://placehold.co/800x1000/FEDCCD/2D221E?text=Srinidhi+Dental+Operatory'"
                 />
-                <div class="absolute inset-0 bg-gradient-to-t from-slatewarm-900/60 via-transparent to-transparent"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-slatewarm-900/65 via-transparent to-transparent"></div>
                 
-                <div class="absolute bottom-5 left-5 right-5 text-white">
+                <div class="absolute bottom-3.5 left-4 right-4 sm:bottom-5 sm:left-5 sm:right-5 text-white">
                   <span class="text-[10px] tracking-widest uppercase font-bold text-peach-300">Modern Operatory</span>
-                  <p class="text-sm font-semibold">3 State-of-the-Art Dental Chairs &amp; Digital Radiography</p>
+                  <p class="text-xs sm:text-sm font-semibold">3 State-of-the-Art Dental Chairs &amp; Digital Radiography</p>
                 </div>
               </div>
 
               <!-- Floating Practo Badge Card -->
-              <div class="absolute -left-6 top-10 glass-card rounded-2xl p-3.5 shadow-xl flex items-center gap-3 animate-float-slow max-w-[220px]">
-                <div class="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-practoblue font-bold text-sm shrink-0">
-                  <i data-lucide="award" class="w-5 h-5 text-practoblue"></i>
+              <div class="absolute left-3 sm:-left-6 top-3 sm:top-10 glass-card rounded-xl sm:rounded-2xl p-2.5 sm:p-3.5 shadow-xl flex items-center gap-2.5 sm:gap-3 animate-float-slow max-w-[175px] sm:max-w-[220px]">
+                <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-practoblue font-bold text-sm shrink-0">
+                  <i data-lucide="award" class="w-4 h-4 sm:w-5 sm:h-5 text-practoblue"></i>
                 </div>
                 <div>
-                  <h4 class="text-xs font-bold text-slatewarm-900">Practo Verified</h4>
-                  <p class="text-[10px] text-slatewarm-700">Top Rated in Karve Nagar</p>
+                  <h4 class="text-[11px] sm:text-xs font-bold text-slatewarm-900 leading-tight">Practo Verified</h4>
+                  <p class="text-[9.5px] sm:text-[10px] text-slatewarm-700 leading-tight mt-0.5">Top Rated in Karve Nagar</p>
                 </div>
               </div>
 
               <!-- Floating Sterilization Protocol Badge -->
-              <div class="absolute -right-6 bottom-14 glass-card rounded-2xl p-3.5 shadow-xl flex items-center gap-3 animate-float-delayed max-w-[210px]">
-                <div class="w-10 h-10 rounded-xl bg-peach-100 flex items-center justify-center text-terracotta shrink-0">
-                  <i data-lucide="shield-check" class="w-5 h-5"></i>
+              <div class="absolute right-3 sm:-right-6 bottom-20 sm:bottom-14 glass-card rounded-xl sm:rounded-2xl p-2.5 sm:p-3.5 shadow-xl flex items-center gap-2.5 sm:gap-3 animate-float-delayed max-w-[175px] sm:max-w-[210px]">
+                <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-peach-100 flex items-center justify-center text-terracotta shrink-0">
+                  <i data-lucide="shield-check" class="w-4 h-4 sm:w-5 sm:h-5"></i>
                 </div>
                 <div>
-                  <h4 class="text-xs font-bold text-slatewarm-900">Strict Asepsis</h4>
-                  <p class="text-[10px] text-slatewarm-700">Hospital-grade Autoclave</p>
+                  <h4 class="text-[11px] sm:text-xs font-bold text-slatewarm-900 leading-tight">Strict Asepsis</h4>
+                  <p class="text-[9.5px] sm:text-[10px] text-slatewarm-700 leading-tight mt-0.5">Hospital-grade Autoclave</p>
                 </div>
               </div>
             </div>
@@ -324,7 +325,7 @@
     </section>
 
     <!-- Quick Highlights Strip -->
-    <section class="py-10 bg-white/75 border-y border-peach-200 backdrop-blur-md">
+    <section class="py-8 sm:py-10 bg-white/75 border-y border-peach-200 backdrop-blur-md">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 md:justify-items-center">
           
@@ -363,10 +364,10 @@
     </section>
 
     <!-- Meet the Doctors Section -->
-    <section id="about" class="py-24 relative">
+    <section id="about" class="py-16 sm:py-24 relative">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 sm:mb-16 gap-4 sm:gap-6">
           <div>
             <span class="text-xs uppercase tracking-widest text-terracotta font-bold">Leading Specialists</span>
             <h2 class="font-editorial text-3xl sm:text-5xl text-slatewarm-900 mt-2 font-bold">
@@ -380,12 +381,12 @@
 
         <!-- 2 Main Doctors Cards Grid + Consultants Panel -->
         <div class="max-w-5xl mx-auto">
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
           
           <!-- Doctor 1: Dr. Srinidhi S. R. -->
-          <div class="glass-card rounded-3xl p-6 flex flex-col justify-between">
+          <div class="glass-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between">
             <div>
-              <div class="aspect-[4/5] rounded-2xl overflow-hidden mb-6 relative bg-peach-100">
+              <div class="aspect-[4/3] sm:aspect-[4/5] rounded-2xl overflow-hidden mb-5 sm:mb-6 relative bg-peach-100">
                 <img 
                   src="https://placehold.co/600x750/FDC4AD/2D221E?text=Dr.+Srinidhi+S.+R." 
                   alt="Dr. Srinidhi S. R." 
@@ -421,9 +422,9 @@
           </div>
 
           <!-- Doctor 2: Dr. Gauri Srinidhi -->
-          <div class="glass-card rounded-3xl p-6 flex flex-col justify-between">
+          <div class="glass-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between">
             <div>
-              <div class="aspect-[4/5] rounded-2xl overflow-hidden mb-6 relative bg-peach-100">
+              <div class="aspect-[4/3] sm:aspect-[4/5] rounded-2xl overflow-hidden mb-5 sm:mb-6 relative bg-peach-100">
                 <img 
                   src="https://placehold.co/600x750/FDC4AD/2D221E?text=Dr.+Gauri+Srinidhi" 
                   alt="Dr. Gauri Srinidhi" 
@@ -461,7 +462,7 @@
           </div>
 
           <!-- Visiting Consultants Rectangle (3 Consultants without Photos) -->
-          <div class="glass-card rounded-3xl p-6 sm:p-8 mt-8">
+          <div class="glass-card rounded-3xl p-5 sm:p-8 mt-6 sm:mt-8">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 mb-6 border-b border-peach-200/80">
               <div>
                 <span class="text-[11px] uppercase tracking-widest text-terracotta font-bold">Visiting Specialists</span>
@@ -537,10 +538,10 @@
     </section>
 
     <!-- Specialities & Treatments Section -->
-    <section id="specialities" class="py-24 bg-white/70 border-y border-peach-200/80">
+    <section id="specialities" class="py-16 sm:py-24 bg-white/70 border-y border-peach-200/80">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="text-center max-w-2xl mx-auto mb-16">
+        <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-16">
           <span class="text-xs uppercase tracking-widest text-terracotta font-bold">57+ Surgeries &amp; Treatments</span>
           <h2 class="font-editorial text-3xl sm:text-5xl text-slatewarm-900 mt-2 font-bold">
             Comprehensive Dental Specialities
@@ -550,7 +551,7 @@
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-8">
           
           <!-- Treatment 1: RCT -->
           <div class="glass-treatment-card rounded-3xl p-7 flex flex-col justify-between">
@@ -672,10 +673,10 @@
     </section>
 
     <!-- Interactive Smile Transformation Section -->
-    <section id="transformation" class="py-24 relative">
+    <section id="transformation" class="py-16 sm:py-24 relative">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="text-center max-w-2xl mx-auto mb-14">
+        <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-14">
           <span class="text-xs uppercase tracking-widest text-terracotta font-bold">Clinical Results</span>
           <h2 class="font-editorial text-3xl sm:text-5xl text-slatewarm-900 mt-2 font-bold">
             Interactive Smile Transformation
@@ -687,7 +688,7 @@
 
         <!-- Slider Container -->
         <div 
-          class="relative w-full aspect-[16/9] max-h-[500px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white select-none" 
+          class="relative w-full aspect-[4/3] sm:aspect-[16/9] max-h-[500px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border-2 sm:border-4 border-white select-none" 
           id="sliderContainer"
         >
           <!-- AFTER Image -->
@@ -697,8 +698,8 @@
             class="absolute inset-0 w-full h-full object-cover"
             onerror="this.src='https://placehold.co/1200x800/FFF2EA/2D221E?text=After+Restoration'"
           />
-          <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs font-bold text-slatewarm-900 shadow">
-            AFTER (Ceramic Restorations &amp; Alignment)
+          <div class="absolute top-2.5 right-2.5 sm:top-4 sm:right-4 bg-white/90 backdrop-blur-md px-2.5 py-1 sm:px-3.5 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold text-slatewarm-900 shadow">
+            AFTER <span class="hidden sm:inline">(Ceramic Restorations &amp; Alignment)</span>
           </div>
 
           <!-- BEFORE Image (clipped) -->
@@ -710,32 +711,32 @@
               style="filter: grayscale(25%) contrast(90%);"
               onerror="this.src='https://placehold.co/1200x800/FEDCCD/2D221E?text=Before+Treatment'"
             />
-            <div class="absolute top-4 left-4 bg-slatewarm-900/85 backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs font-bold text-white shadow">
+            <div class="absolute top-2.5 left-2.5 sm:top-4 sm:left-4 bg-slatewarm-900/85 backdrop-blur-md px-2.5 py-1 sm:px-3.5 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold text-white shadow">
               BEFORE
             </div>
           </div>
 
           <!-- Divider Handle -->
           <div id="sliderHandle" class="absolute inset-y-0 left-1/2 -ml-0.5 w-1 bg-white cursor-ew-resize flex items-center justify-center shadow-lg">
-            <div class="w-10 h-10 -ml-[19px] rounded-full bg-white shadow-xl flex items-center justify-center border-2 border-terracotta text-terracotta hover:scale-110 active:scale-95 transition-transform">
-              <i data-lucide="chevrons-left-right" class="w-5 h-5"></i>
+            <div class="w-9 h-9 sm:w-10 sm:h-10 -ml-[17px] sm:-ml-[19px] rounded-full bg-white shadow-xl flex items-center justify-center border-2 border-terracotta text-terracotta hover:scale-110 active:scale-95 transition-transform">
+              <i data-lucide="chevrons-left-right" class="w-4 h-4 sm:w-5 sm:h-5"></i>
             </div>
           </div>
         </div>
 
-        <div class="flex flex-col sm:flex-row items-center justify-between text-xs text-slatewarm-700 mt-4 px-2">
+        <div class="flex flex-col sm:flex-row items-center justify-between text-center sm:text-left text-xs text-slatewarm-700 mt-4 px-2 gap-1">
           <span>Procedure: Anterior Aesthetic Veneers &amp; Gum Contouring</span>
-          <span class="mt-1 sm:mt-0 font-bold text-terracotta">Srinidhi Dental Clinic • Karve Nagar, Pune</span>
+          <span class="font-bold text-terracotta">Srinidhi Dental Clinic • Karve Nagar, Pune</span>
         </div>
 
       </div>
     </section>
 
     <!-- Verified Practo Stories Section -->
-    <section id="testimonials" class="py-24 bg-white/70 border-y border-peach-200">
+    <section id="testimonials" class="py-16 sm:py-24 bg-white/70 border-y border-peach-200">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 gap-5 sm:gap-6">
           <div class="max-w-2xl">
             <div class="glass-stories-badge inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold text-terracotta mb-3">
               <i data-lucide="shield-check" class="w-3.5 h-3.5 text-terracotta"></i>
@@ -975,16 +976,16 @@
         <div class="flex items-center justify-center gap-2 mt-8" id="testimonialDots"></div>
 
         <!-- Practo Read More Callout -->
-        <div class="mt-12 text-center">
+        <div class="mt-10 sm:mt-12 text-center">
           <a 
             href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" 
             target="_blank" 
             rel="noopener noreferrer"
-            class="glass-practo-feedback-btn inline-flex items-center gap-2.5 text-xs uppercase tracking-wider font-bold px-7 py-3 rounded-full transition-all group"
+            class="glass-practo-feedback-btn inline-flex items-center justify-center gap-2 sm:gap-2.5 text-[11px] sm:text-xs uppercase tracking-wider font-bold px-5 sm:px-7 py-3 rounded-full transition-all group max-w-full"
           >
-            <i data-lucide="message-square-heart" class="w-4 h-4 text-terracotta group-hover:scale-110 transition-transform"></i>
+            <i data-lucide="message-square-heart" class="w-4 h-4 text-terracotta shrink-0 group-hover:scale-110 transition-transform"></i>
             <span>Read All 257+ Patient Feedback on Practo Profile</span>
-            <i data-lucide="external-link" class="w-3.5 h-3.5 text-terracotta group-hover:translate-x-0.5 transition-transform"></i>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 text-terracotta shrink-0 group-hover:translate-x-0.5 transition-transform"></i>
           </a>
         </div>
 
@@ -992,12 +993,12 @@
     </section>
 
     <!-- Clinical Treatment Guide Section -->
-    <section id="fees" class="py-24 relative">
+    <section id="fees" class="py-16 sm:py-24 relative">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="glass-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+        <div class="glass-card rounded-3xl p-4 sm:p-10 relative overflow-hidden">
           
-          <div class="text-center max-w-xl mx-auto mb-10">
+          <div class="text-center max-w-xl mx-auto mb-7 sm:mb-10">
             <span class="text-xs uppercase tracking-widest text-terracotta font-bold">Procedure Details</span>
             <h2 class="font-editorial text-3xl sm:text-4xl text-slatewarm-900 mt-2 font-bold">
               Treatment Guide
@@ -1007,16 +1008,17 @@
             </p>
           </div>
 
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-7 items-stretch">
             
             <!-- Floating Responsive Glassmorphic Treatment Selector (Left / Tabs) -->
-            <div class="lg:col-span-5 space-y-2.5" role="tablist" aria-label="Select Treatment">
-              <label class="block text-[11px] font-bold uppercase tracking-wider text-slatewarm-900 mb-1">Select Procedure</label>
+            <div class="lg:col-span-5">
+              <label class="block text-[11px] font-bold uppercase tracking-wider text-slatewarm-900 mb-2">Select Procedure</label>
+              <div class="flex lg:flex-col gap-2.5 overflow-x-auto pb-2 lg:pb-0 no-scrollbar" role="tablist" aria-label="Select Treatment">
               
               <!-- 1. Root Canal Treatment -->
               <button 
                 type="button" 
-                class="treatment-guide-tab glass-treatment-selector active w-full p-3.5 rounded-2xl text-left flex items-center justify-between group"
+                class="treatment-guide-tab glass-treatment-selector active shrink-0 min-w-[215px] sm:min-w-[240px] lg:min-w-0 lg:w-full p-3 sm:p-3.5 rounded-2xl text-left flex items-center justify-between gap-2 group"
                 data-guide="rct"
                 role="tab"
                 aria-selected="true"
@@ -1030,13 +1032,13 @@
                     <div class="text-[10px] text-slatewarm-600 font-medium">Biological Endodontics</div>
                   </div>
                 </div>
-                <svg class="w-4 h-4 text-terracotta transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                <svg class="w-4 h-4 text-terracotta shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
               </button>
 
               <!-- 2. Ceramic Crowns & Bridges -->
               <button 
                 type="button" 
-                class="treatment-guide-tab glass-treatment-selector w-full p-3.5 rounded-2xl text-left flex items-center justify-between group font-semibold text-slatewarm-800"
+                class="treatment-guide-tab glass-treatment-selector shrink-0 min-w-[215px] sm:min-w-[240px] lg:min-w-0 lg:w-full p-3 sm:p-3.5 rounded-2xl text-left flex items-center justify-between gap-2 group font-semibold text-slatewarm-800"
                 data-guide="crown"
                 role="tab"
                 aria-selected="false"
@@ -1050,13 +1052,13 @@
                     <div class="text-[10px] text-slatewarm-600 font-medium">Metal-Free Restorations</div>
                   </div>
                 </div>
-                <svg class="w-4 h-4 text-slatewarm-400 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                <svg class="w-4 h-4 text-slatewarm-400 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
               </button>
 
               <!-- 3. Dental Implants -->
               <button 
                 type="button" 
-                class="treatment-guide-tab glass-treatment-selector w-full p-3.5 rounded-2xl text-left flex items-center justify-between group font-semibold text-slatewarm-800"
+                class="treatment-guide-tab glass-treatment-selector shrink-0 min-w-[215px] sm:min-w-[240px] lg:min-w-0 lg:w-full p-3 sm:p-3.5 rounded-2xl text-left flex items-center justify-between gap-2 group font-semibold text-slatewarm-800"
                 data-guide="implant"
                 role="tab"
                 aria-selected="false"
@@ -1070,13 +1072,13 @@
                     <div class="text-[10px] text-slatewarm-600 font-medium">Permanent Tooth Replacement</div>
                   </div>
                 </div>
-                <svg class="w-4 h-4 text-slatewarm-400 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                <svg class="w-4 h-4 text-slatewarm-400 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
               </button>
 
               <!-- 4. Teeth Cleaning & Polishing -->
               <button 
                 type="button" 
-                class="treatment-guide-tab glass-treatment-selector w-full p-3.5 rounded-2xl text-left flex items-center justify-between group font-semibold text-slatewarm-800"
+                class="treatment-guide-tab glass-treatment-selector shrink-0 min-w-[215px] sm:min-w-[240px] lg:min-w-0 lg:w-full p-3 sm:p-3.5 rounded-2xl text-left flex items-center justify-between gap-2 group font-semibold text-slatewarm-800"
                 data-guide="cleaning"
                 role="tab"
                 aria-selected="false"
@@ -1090,13 +1092,13 @@
                     <div class="text-[10px] text-slatewarm-600 font-medium">Ultrasonic Prophylaxis</div>
                   </div>
                 </div>
-                <svg class="w-4 h-4 text-slatewarm-400 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                <svg class="w-4 h-4 text-slatewarm-400 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
               </button>
 
               <!-- 5. In-Clinic Consultation -->
               <button 
                 type="button" 
-                class="treatment-guide-tab glass-treatment-selector w-full p-3.5 rounded-2xl text-left flex items-center justify-between group font-semibold text-slatewarm-800"
+                class="treatment-guide-tab glass-treatment-selector shrink-0 min-w-[215px] sm:min-w-[240px] lg:min-w-0 lg:w-full p-3 sm:p-3.5 rounded-2xl text-left flex items-center justify-between gap-2 group font-semibold text-slatewarm-800"
                 data-guide="consult"
                 role="tab"
                 aria-selected="false"
@@ -1110,13 +1112,14 @@
                     <div class="text-[10px] text-slatewarm-600 font-medium">Consultation Fee: ₹500</div>
                   </div>
                 </div>
-                <svg class="w-4 h-4 text-slatewarm-400 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                <svg class="w-4 h-4 text-slatewarm-400 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
               </button>
 
+              </div>
             </div>
 
             <!-- Detailed Guide Display (Right) -->
-            <div id="treatmentGuideDisplay" class="lg:col-span-7 bg-white/70 backdrop-blur-md rounded-2xl p-5 sm:p-6 border border-peach-200/90 shadow-lg flex flex-col justify-between h-full">
+            <div id="treatmentGuideDisplay" class="lg:col-span-7 bg-white/70 backdrop-blur-md rounded-2xl p-4 sm:p-6 border border-peach-200/90 shadow-lg flex flex-col justify-between h-full">
               <div>
                 <!-- Header Badge & Consultation Fee -->
                 <div class="flex items-center justify-between gap-3 flex-wrap mb-3">
@@ -1137,18 +1140,18 @@
                 </p>
 
                 <!-- 3 Quick Overview Pills -->
-                <div class="grid grid-cols-3 gap-2.5 mb-4">
-                  <div class="bg-white/80 rounded-xl p-2.5 border border-peach-200/80 text-center shadow-xs">
-                    <span class="block text-[10px] text-slatewarm-600 font-semibold uppercase tracking-wider">Duration</span>
-                    <span class="font-bold text-xs sm:text-sm text-slatewarm-900 mt-0.5 block">45–60 Mins</span>
+                <div class="grid grid-cols-3 gap-1.5 sm:gap-2.5 mb-4">
+                  <div class="bg-white/80 rounded-xl p-2 sm:p-2.5 border border-peach-200/80 text-center shadow-xs">
+                    <span class="block text-[9.5px] sm:text-[10px] text-slatewarm-600 font-semibold uppercase tracking-wider">Duration</span>
+                    <span class="font-bold text-[11px] sm:text-sm text-slatewarm-900 mt-0.5 block leading-tight">45–60 Mins</span>
                   </div>
-                  <div class="bg-white/80 rounded-xl p-2.5 border border-peach-200/80 text-center shadow-xs">
-                    <span class="block text-[10px] text-slatewarm-600 font-semibold uppercase tracking-wider">Technique</span>
-                    <span class="font-bold text-xs sm:text-sm text-slatewarm-900 mt-0.5 block">Rotary System</span>
+                  <div class="bg-white/80 rounded-xl p-2 sm:p-2.5 border border-peach-200/80 text-center shadow-xs">
+                    <span class="block text-[9.5px] sm:text-[10px] text-slatewarm-600 font-semibold uppercase tracking-wider">Technique</span>
+                    <span class="font-bold text-[11px] sm:text-sm text-slatewarm-900 mt-0.5 block leading-tight">Rotary System</span>
                   </div>
-                  <div class="bg-white/80 rounded-xl p-2.5 border border-peach-200/80 text-center shadow-xs">
-                    <span class="block text-[10px] text-slatewarm-600 font-semibold uppercase tracking-wider">Recovery</span>
-                    <span class="font-bold text-xs sm:text-sm text-slatewarm-900 mt-0.5 block">Same Day</span>
+                  <div class="bg-white/80 rounded-xl p-2 sm:p-2.5 border border-peach-200/80 text-center shadow-xs">
+                    <span class="block text-[9.5px] sm:text-[10px] text-slatewarm-600 font-semibold uppercase tracking-wider">Recovery</span>
+                    <span class="font-bold text-[11px] sm:text-sm text-slatewarm-900 mt-0.5 block leading-tight">Same Day</span>
                   </div>
                 </div>
 
@@ -1286,11 +1289,11 @@
                   ${item.desc}
                 </p>
 
-                <div class="grid grid-cols-3 gap-2.5 mb-4">
+                <div class="grid grid-cols-3 gap-1.5 sm:gap-2.5 mb-4">
                   ${item.pills.map(p => `
-                    <div class="bg-white/80 rounded-xl p-2.5 border border-peach-200/80 text-center shadow-xs">
-                      <span class="block text-[10px] text-slatewarm-600 font-semibold uppercase tracking-wider">${p.label}</span>
-                      <span class="font-bold text-xs sm:text-sm text-slatewarm-900 mt-0.5 block">${p.value}</span>
+                    <div class="bg-white/80 rounded-xl p-2 sm:p-2.5 border border-peach-200/80 text-center shadow-xs">
+                      <span class="block text-[9.5px] sm:text-[10px] text-slatewarm-600 font-semibold uppercase tracking-wider">${p.label}</span>
+                      <span class="font-bold text-[11px] sm:text-sm text-slatewarm-900 mt-0.5 block leading-tight">${p.value}</span>
                     </div>
                   `).join('')}
                 </div>
@@ -1348,10 +1351,10 @@
     </section>
 
     <!-- Clinic Overview & Details Section -->
-    <section id="clinic-info" class="py-20 bg-white/60 border-t border-peach-200">
+    <section id="clinic-info" class="py-14 sm:py-20 bg-white/60 border-t border-peach-200">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="text-center max-w-xl mx-auto mb-14">
+        <div class="text-center max-w-xl mx-auto mb-10 sm:mb-14">
           <span class="text-xs uppercase tracking-widest text-terracotta font-bold">Clinic Overview</span>
           <h2 class="font-editorial text-3xl sm:text-4xl text-slatewarm-900 mt-2 font-bold">
             to be replaced with CLINIC OVERVIEW
@@ -1361,10 +1364,10 @@
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-8">
           
           <!-- Box 1: Address & Landmark -->
-          <div class="glass-card rounded-3xl p-7">
+          <div class="glass-card rounded-3xl p-5 sm:p-7">
             <div class="w-11 h-11 rounded-xl bg-peach-100 flex items-center justify-center text-terracotta mb-5">
               <i data-lucide="map-pin" class="w-5 h-5"></i>
             </div>
@@ -1389,25 +1392,25 @@
           </div>
 
           <!-- Box 2: Operating Timings -->
-          <div class="glass-card rounded-3xl p-7">
+          <div class="glass-card rounded-3xl p-5 sm:p-7">
             <div class="w-11 h-11 rounded-xl bg-peach-100 flex items-center justify-center text-terracotta mb-5">
               <i data-lucide="clock" class="w-5 h-5"></i>
             </div>
             <h3 class="font-editorial text-xl font-bold text-slatewarm-900 mb-2">Consultation Hours</h3>
             <ul class="text-xs text-slatewarm-700 space-y-2">
-              <li class="flex justify-between font-medium">
+              <li class="flex justify-between gap-2 font-medium">
                 <span>Monday – Saturday:</span>
-                <span class="font-bold text-slatewarm-900">10:00 AM – 6:30 PM</span>
+                <span class="font-bold text-slatewarm-900 text-right">10:00 AM – 6:30 PM</span>
               </li>
-              <li class="flex justify-between text-slatewarm-700">
+              <li class="flex justify-between gap-2 text-slatewarm-700">
                 <span>Dr. Srinidhi S.R. (RCT):</span>
-                <span>03:30 PM – 06:30 PM</span>
+                <span class="text-right">03:30 PM – 06:30 PM</span>
               </li>
-              <li class="flex justify-between text-slatewarm-700">
+              <li class="flex justify-between gap-2 text-slatewarm-700">
                 <span>Dr. Gauri Srinidhi:</span>
-                <span>10:00 AM – 06:00 PM</span>
+                <span class="text-right">10:00 AM – 06:00 PM</span>
               </li>
-              <li class="flex justify-between pt-2 border-t border-peach-200 text-terracotta font-semibold">
+              <li class="flex justify-between gap-2 pt-2 border-t border-peach-200 text-terracotta font-semibold">
                 <span>Sunday:</span>
                 <span>Closed</span>
               </li>
@@ -1415,7 +1418,7 @@
           </div>
 
           <!-- Box 3: Facilities & Amenities -->
-          <div class="glass-card rounded-3xl p-7">
+          <div class="glass-card rounded-3xl p-5 sm:p-7">
             <div class="w-11 h-11 rounded-xl bg-peach-100 flex items-center justify-center text-terracotta mb-5">
               <i data-lucide="sparkle" class="w-5 h-5"></i>
             </div>
@@ -1443,14 +1446,14 @@
         </div>
 
         <!-- Google Maps Plugin Card -->
-        <div class="mt-10 glass-card rounded-3xl p-6 sm:p-8 overflow-hidden shadow-xl">
-          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-6">
+        <div class="mt-8 sm:mt-10 glass-card rounded-3xl p-5 sm:p-8 overflow-hidden shadow-xl">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 sm:gap-6 mb-5 sm:mb-6">
             <div>
               <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-peach-100 text-xs font-bold text-terracotta mb-2">
                 <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
                 <span>Google Maps Location</span>
               </div>
-              <h3 class="font-editorial text-2xl font-bold text-slatewarm-900">Find Srinidhi Dental Clinic in Karve Nagar</h3>
+              <h3 class="font-editorial text-xl sm:text-2xl font-bold text-slatewarm-900">Find Srinidhi Dental Clinic in Karve Nagar</h3>
               <p class="text-xs text-slatewarm-700 mt-1">
                 Opposite Vandevi Mandir, #8 Vithai Plaza, Hingne Budrukh, Pune, Maharashtra 411052
               </p>
@@ -1460,7 +1463,7 @@
               href="https://www.google.com/maps/place/Srinidhi+Dental+Clinic/@18.4915073,73.8128955,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc2bfe79aaaaaab:0x533a1a8ba4f8016e!8m2!3d18.4915022!4d73.8154704!16s%2Fg%2F1tfm532h?entry=ttu&amp;g_ep=EgoyMDI2MTAwNy4wIKXMDSoASAFQAw%3D%3D" 
               target="_blank" 
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-white text-xs font-bold uppercase tracking-wider shadow-md shadow-terracotta/25 hover:shadow-lg transition-all self-start lg:self-center shrink-0 group active:scale-95"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-white text-xs font-bold uppercase tracking-wider shadow-md shadow-terracotta/25 hover:shadow-lg transition-all self-start lg:self-center shrink-0 group active:scale-95"
             >
               <i data-lucide="navigation" class="w-4 h-4"></i>
               <span>Get Directions on Google Maps</span>
@@ -1469,7 +1472,7 @@
           </div>
 
           <!-- Responsive Interactive Map Embed -->
-          <div class="w-full h-[360px] sm:h-[420px] rounded-2xl overflow-hidden border border-peach-200 shadow-inner bg-peach-50 relative group">
+          <div class="w-full h-[240px] sm:h-[360px] md:h-[420px] rounded-2xl overflow-hidden border border-peach-200 shadow-inner bg-peach-50 relative group">
             <a 
               href="https://www.google.com/maps/place/Srinidhi+Dental+Clinic/@18.4915073,73.8128955,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc2bfe79aaaaaab:0x533a1a8ba4f8016e!8m2!3d18.4915022!4d73.8154704!16s%2Fg%2F1tfm532h?entry=ttu&amp;g_ep=EgoyMDI2MTAwNy4wIKXMDSoASAFQAw%3D%3D" 
               target="_blank" 
@@ -1490,29 +1493,29 @@
     </section>
 
     <!-- Patient FAQs & Schedule Visit Section -->
-    <section id="faqs" class="py-20 relative">
+    <section id="faqs" class="py-14 sm:py-20 relative">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="text-center mb-12">
+        <div class="text-center mb-8 sm:mb-12">
           <span class="text-xs uppercase tracking-widest text-terracotta font-bold">Frequently Asked Questions</span>
           <h2 class="font-editorial text-3xl sm:text-4xl text-slatewarm-900 mt-2 font-bold">
             Patient Enquiries &amp; Answers
           </h2>
         </div>
 
-        <div class="space-y-4 mb-14">
+        <div class="space-y-3 sm:space-y-4 mb-10 sm:mb-14">
           
           <div class="glass-card rounded-2xl overflow-hidden">
             <button 
               type="button"
-              class="faq-toggle-btn w-full p-5 text-left flex justify-between items-center font-bold text-xs sm:text-sm text-slatewarm-900 hover:text-terracotta transition-colors"
+              class="faq-toggle-btn w-full p-4 sm:p-5 gap-3 text-left flex justify-between items-center font-bold text-xs sm:text-sm text-slatewarm-900 hover:text-terracotta transition-colors"
               aria-expanded="false"
               aria-controls="faq1"
             >
               <span>How can I book an appointment with Dr. Srinidhi S. R. or Dr. Gauri?</span>
-              <i data-lucide="plus" class="w-4 h-4 text-terracotta transition-transform duration-300"></i>
+              <i data-lucide="plus" class="w-4 h-4 text-terracotta transition-transform duration-300 shrink-0"></i>
             </button>
-            <div id="faq1" class="faq-content hidden px-5 pb-5 text-xs text-slatewarm-700 leading-relaxed border-t border-peach-200 pt-3">
+            <div id="faq1" class="faq-content hidden px-4 sm:px-5 pb-4 sm:pb-5 text-xs text-slatewarm-700 leading-relaxed border-t border-peach-200 pt-3">
               You can easily view slots and book your in-clinic consultation directly through our official Practo page. Simply click any "Book on Practo" button across our website, and you can also call on  7709604281  during working hours.
             </div>
           </div>
@@ -1520,14 +1523,14 @@
           <div class="glass-card rounded-2xl overflow-hidden">
             <button 
               type="button"
-              class="faq-toggle-btn w-full p-5 text-left flex justify-between items-center font-bold text-xs sm:text-sm text-slatewarm-900 hover:text-terracotta transition-colors"
+              class="faq-toggle-btn w-full p-4 sm:p-5 gap-3 text-left flex justify-between items-center font-bold text-xs sm:text-sm text-slatewarm-900 hover:text-terracotta transition-colors"
               aria-expanded="false"
               aria-controls="faq2"
             >
               <span>What is the consultation fee at Srinidhi Dental Clinic?</span>
-              <i data-lucide="plus" class="w-4 h-4 text-terracotta transition-transform duration-300"></i>
+              <i data-lucide="plus" class="w-4 h-4 text-terracotta transition-transform duration-300 shrink-0"></i>
             </button>
-            <div id="faq2" class="faq-content hidden px-5 pb-5 text-xs text-slatewarm-700 leading-relaxed border-t border-peach-200 pt-3">
+            <div id="faq2" class="faq-content hidden px-4 sm:px-5 pb-4 sm:pb-5 text-xs text-slatewarm-700 leading-relaxed border-t border-peach-200 pt-3">
               The initial checkup and consultation fee is ₹500.
             </div>
           </div>
@@ -1535,14 +1538,14 @@
           <div class="glass-card rounded-2xl overflow-hidden">
             <button 
               type="button"
-              class="faq-toggle-btn w-full p-5 text-left flex justify-between items-center font-bold text-xs sm:text-sm text-slatewarm-900 hover:text-terracotta transition-colors"
+              class="faq-toggle-btn w-full p-4 sm:p-5 gap-3 text-left flex justify-between items-center font-bold text-xs sm:text-sm text-slatewarm-900 hover:text-terracotta transition-colors"
               aria-expanded="false"
               aria-controls="faq3"
             >
               <span>Can Root Canal Treatment (RCT) be done in a single sitting?</span>
-              <i data-lucide="plus" class="w-4 h-4 text-terracotta transition-transform duration-300"></i>
+              <i data-lucide="plus" class="w-4 h-4 text-terracotta transition-transform duration-300 shrink-0"></i>
             </button>
-            <div id="faq3" class="faq-content hidden px-5 pb-5 text-xs text-slatewarm-700 leading-relaxed border-t border-peach-200 pt-3">
+            <div id="faq3" class="faq-content hidden px-4 sm:px-5 pb-4 sm:pb-5 text-xs text-slatewarm-700 leading-relaxed border-t border-peach-200 pt-3">
               Yes, in many non-infected or vital cases, Dr. Srinidhi S. R. performs single-visit RCT with rotary endodontics. If infection is extensive, 2-3 short sittings ensure thorough sterilization of the canals.
             </div>
           </div>
@@ -1550,14 +1553,14 @@
           <div class="glass-card rounded-2xl overflow-hidden">
             <button 
               type="button"
-              class="faq-toggle-btn w-full p-5 text-left flex justify-between items-center font-bold text-xs sm:text-sm text-slatewarm-900 hover:text-terracotta transition-colors"
+              class="faq-toggle-btn w-full p-4 sm:p-5 gap-3 text-left flex justify-between items-center font-bold text-xs sm:text-sm text-slatewarm-900 hover:text-terracotta transition-colors"
               aria-expanded="false"
               aria-controls="faq4"
             >
               <span>What sterilization protocols are practiced?</span>
-              <i data-lucide="plus" class="w-4 h-4 text-terracotta transition-transform duration-300"></i>
+              <i data-lucide="plus" class="w-4 h-4 text-terracotta transition-transform duration-300 shrink-0"></i>
             </button>
-            <div id="faq4" class="faq-content hidden px-5 pb-5 text-xs text-slatewarm-700 leading-relaxed border-t border-peach-200 pt-3">
+            <div id="faq4" class="faq-content hidden px-4 sm:px-5 pb-4 sm:pb-5 text-xs text-slatewarm-700 leading-relaxed border-t border-peach-200 pt-3">
               We strictly adhere to hospital-grade sterilization protocols with high-pressure vacuum autoclaving, disposable barrier pouches, and surface disinfection between every patient.
             </div>
           </div>
@@ -1568,10 +1571,10 @@
 
       <!-- Schedule Visit CTA Banner -->
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="rounded-3xl p-8 sm:p-14 bg-gradient-to-r from-peach-300 via-peach-200 to-peach-100 text-slatewarm-900 shadow-xl border border-white flex flex-col lg:flex-row items-center justify-between gap-8">
+        <div class="rounded-3xl p-6 sm:p-14 bg-gradient-to-r from-peach-300 via-peach-200 to-peach-100 text-slatewarm-900 shadow-xl border border-white flex flex-col lg:flex-row items-center justify-between gap-6 sm:gap-8">
           
-          <div class="space-y-3 text-center lg:text-left">
-            <h2 class="font-editorial text-3xl sm:text-4xl font-bold leading-tight">Ready to Schedule Your In-Clinic Visit?</h2>
+          <div class="space-y-2.5 sm:space-y-3 text-center lg:text-left">
+            <h2 class="font-editorial text-2xl sm:text-4xl font-bold leading-tight">Ready to Schedule Your In-Clinic Visit?</h2>
             <p class="text-xs sm:text-sm text-slatewarm-700 max-w-lg">
               Check real-time slot availability for Dr. Srinidhi S. R. or Dr. Gauri Srinidhi directly on Practo.
             </p>
@@ -1581,7 +1584,7 @@
             href="https://www.practo.com/pune/clinic/dr-srinidhi-s-dental-clinic-karvenagar" 
             target="_blank" 
             rel="noopener noreferrer"
-            class="px-8 py-4 rounded-full bg-terracotta hover:bg-terracotta-hover text-white font-bold text-xs uppercase tracking-wider shadow-xl shadow-terracotta/30 transition-all active:scale-95 shrink-0 flex items-center gap-2.5 group"
+            class="w-full sm:w-auto justify-center px-8 py-4 rounded-full bg-terracotta hover:bg-terracotta-hover text-white font-bold text-xs uppercase tracking-wider shadow-xl shadow-terracotta/30 transition-all active:scale-95 shrink-0 flex items-center gap-2.5 group"
           >
             <span>Book In-Clinic Visit on Practo</span>
             <i data-lucide="external-link" class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
@@ -1594,9 +1597,9 @@
   </main>
 
   <!-- Comprehensive Footer -->
-  <footer class="bg-slatewarm-900 text-white pt-16 pb-12 border-t border-peach-200/20">
+  <footer class="bg-slatewarm-900 text-white pt-12 pb-10 sm:pt-16 sm:pb-12 border-t border-peach-200/20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 pb-10 sm:pb-12 border-b border-white/10">
         
         <!-- Brand Summary -->
         <div class="space-y-4">
@@ -1671,7 +1674,7 @@
       </div>
 
       <!-- Footer Bottom -->
-      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-[11px] text-peach-200/50 gap-4">
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-center sm:text-left text-[11px] text-peach-200/50 gap-3 sm:gap-4">
         <p>© 2026 Srinidhi Dental Clinic, Karve Nagar, Pune. All rights reserved.</p>
         <p>Maharashtra State Dental Council Registered • Verified Practo Profile</p>
       </div>
